@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <section class="hero-section">
+    <div class="hero-text">
+      <p class="eyebrow">Step 1</p>
+      <h1>Upload a clean invoice PDF</h1>
+      <p class="hero-copy">
+        This page only handles the upload and extraction step. It keeps the
+        first action small, which is why it feels faster and avoids the old
+        “everything is loading” experience.
+      </p>
+      <div class="tag-row">
+        <span class="tag">pdfplumber extraction</span>
+        <span class="tag">LLM JSON parsing</span>
+        <span class="tag">Company demo flow</span>
+      </div>
+    </div>
+
+    <div class="hero-panel">
+      <form action="{{ url_for('upload_submit') }}" method="post" enctype="multipart/form-data" class="upload-form js-loading-form">
+        <label for="invoice_pdf" class="field-label">Choose invoice PDF</label>
+        <input id="invoice_pdf" name="invoice_pdf" type="file" accept=".pdf" required>
+        <button type="submit" data-loading-text="Extracting invoice...">Upload and extract</button>
+        <p class="form-note">Accepted input: digital PDF invoices. Scanned image PDFs may fail.</p>
+      </form>
+
+      {% if has_api_key %}
+        <p class="support-copy">API key detected. Extraction and classification are available.</p>
+      {% else %}
+        <p class="support-copy support-copy-warn">No API key detected. Add it to <code>.env</code> before continuing.</p>
+      {% endif %}
+    </div>
+  </section>
+
+  <section class="card info-card">
+    <div>
+      <p class="eyebrow">Workflow</p>
+      <h2>Shorter pages, cleaner demo</h2>
+    </div>
+    <div class="mini-grid">
+      <article>
+        <strong>Upload</strong>
+        <p>Choose a PDF and extract vendor, date, totals, and line items.</p>
+      </article>
+      <article>
+        <strong>Extract Review</strong>
+        <p>Check the parsed invoice before spending time on classification.</p>
+      </article>
+      <article>
+        <strong>Classification</strong>
+        <p>Review NAICS suggestions and override any low-confidence items.</p>
+      </article>
+      <article>
+        <strong>Results</strong>
+        <p>View CO2e metrics, charts, traceability, and the audit summary.</p>
+      </article>
+    </div>
+  </section>
+{% endblock %}

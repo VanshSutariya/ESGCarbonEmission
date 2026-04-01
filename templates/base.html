@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page_title }}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand-wrap">
+        <a href="{{ url_for('upload_page') }}" class="brand">ESG Carbon Copilot</a>
+        <p class="brand-copy">Invoice-to-emissions workflow for Scope 3 purchased goods and services.</p>
+      </div>
+
+      <nav class="step-nav" aria-label="Workflow steps">
+        <a href="{{ url_for('upload_page') }}" class="step-link {% if current_step == 'upload' %}is-current{% endif %}">Upload</a>
+        <a href="{{ url_for('extract_page') if has_extraction else '#' }}" class="step-link {% if current_step == 'extract' %}is-current{% endif %} {% if not has_extraction %}is-disabled{% endif %}">Extract</a>
+        <a href="{{ url_for('classify_page') if has_extraction else '#' }}" class="step-link {% if current_step == 'classify' %}is-current{% endif %} {% if not has_extraction %}is-disabled{% endif %}">Classify</a>
+        <a href="{{ url_for('results_page') if has_results else '#' }}" class="step-link {% if current_step == 'results' %}is-current{% endif %} {% if not has_results %}is-disabled{% endif %}">Results</a>
+      </nav>
+
+      <form action="{{ url_for('reset_flow') }}" method="post">
+        <button type="submit" class="ghost-button">Start over</button>
+      </form>
+    </header>
+
+    <main class="page">
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          <div class="flash-stack">
+            {% for category, message in messages %}
+              <section class="flash flash-{{ category }}">
+                {{ message }}
+              </section>
+            {% endfor %}
+          </div>
+        {% endif %}
+      {% endwith %}
+
+      {% block content %}{% endblock %}
+    </main>
+
+    <script>
+      const loadingForms = document.querySelectorAll(".js-loading-form");
+      loadingForms.forEach((form) => {
+        form.addEventListener("submit", () => {
+          const button = form.querySelector("button[type='submit']");
+          if (!button) return;
+          button.textContent = button.dataset.loadingText || "Working...";
+          button.disabled = true;
+          form.classList.add("is-loading");
+        });
+      });
+    </script>
+  </body>
+</html>

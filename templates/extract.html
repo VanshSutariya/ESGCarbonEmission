@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <section class="page-heading">
+    <div>
+      <p class="eyebrow">Step 2</p>
+      <h1>Review extracted invoice data</h1>
+      <p class="hero-copy">Confirm that the invoice fields and line items look correct before running classification.</p>
+    </div>
+    <div class="page-actions">
+      <a href="{{ url_for('upload_page') }}" class="ghost-link">Upload a different file</a>
+      <form action="{{ url_for('classify_submit') }}" method="post" class="js-loading-form">
+        <button type="submit" data-loading-text="Classifying line items...">Run classification</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="metric-grid">
+    <article class="metric-card">
+      <span>Vendor</span>
+      <strong>{{ extraction.vendor_name or "Unknown Vendor" }}</strong>
+    </article>
+    <article class="metric-card">
+      <span>Invoice #</span>
+      <strong>{{ extraction.invoice_number or "Missing" }}</strong>
+    </article>
+    <article class="metric-card">
+      <span>Date</span>
+      <strong>{{ extraction.invoice_date or "Missing" }}</strong>
+    </article>
+    <article class="metric-card">
+      <span>Total</span>
+      <strong>${{ "%.2f"|format(extraction.total or 0) }} {{ extraction.currency or "USD" }}</strong>
+    </article>
+  </section>
+
+  <section class="split-layout">
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <p class="eyebrow">Line Items</p>
+          <h2>{{ extraction.line_items|length }} extracted rows</h2>
+        </div>
+        <span class="subtle-label">{{ file_name }}</span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Description</th>
+              <th>Qty</th>
+              <th>Unit Price</th>
+              <th>Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for item in extraction.line_items %}
+              <tr>
+                <td>{{ item.description }}</td>
+                <td>{{ item.quantity }}</td>
+                <td>${{ "%.2f"|format(item.unit_price or 0) }}</td>
+                <td>${{ "%.2f"|format(item.amount or 0) }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <p class="eyebrow">Raw Preview</p>
+          <h2>Source text sample</h2>
+        </div>
+      </div>
+      <details class="details-panel" open>
+        <summary>Show extracted text preview</summary>
+        <pre class="code-block">{{ extraction.raw_text_preview }}</pre>
+      </details>
+    </article>
+  </section>
+{% endblock %}

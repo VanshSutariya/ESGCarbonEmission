@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <section class="page-heading">
+    <div>
+      <p class="eyebrow">Step 4</p>
+      <h1>Results dashboard</h1>
+      <p class="hero-copy">Final emissions output, chart views, and audit traceability for the processed invoice.</p>
+    </div>
+    <div class="page-actions">
+      <a href="{{ url_for('classify_page') }}" class="ghost-link">Back to classification</a>
+    </div>
+  </section>
+
+  <section class="metric-grid metric-grid-wide">
+    {% for metric in results_vm.metric_items %}
+      <article class="metric-card">
+        <span>{{ metric.label }}</span>
+        <strong>{{ metric.value }}</strong>
+      </article>
+    {% endfor %}
+  </section>
+
+  <section class="chart-grid">
+    <article class="card chart-card">
+      <div class="card-head">
+        <div>
+          <p class="eyebrow">Graph 1</p>
+          <h2>CO2e by category</h2>
+        </div>
+      </div>
+
+      <div class="bar-chart">
+        {% for item in results_vm.category_chart %}
+          <div class="bar-row">
+            <div class="bar-label">
+              <strong>{{ item.label }}</strong>
+              <span>{{ "%.1f"|format(item.percent) }}%</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="width: {{ "%.2f"|format(item.width) }}%"></div>
+            </div>
+            <div class="bar-value">{{ "%.2f"|format(item.value) }} kg</div>
+          </div>
+        {% endfor %}
+      </div>
+    </article>
+
+    <article class="card chart-card">
+      <div class="card-head">
+        <div>
+          <p class="eyebrow">Graph 2</p>
+          <h2>Highest-emission line items</h2>
+        </div>
+      </div>
+
+      <div class="bar-chart">
+        {% for item in results_vm.top_items_chart %}
+          <div class="bar-row">
+            <div class="bar-label bar-label-stacked">
+              <strong>{{ item.label }}</strong>
+              <span>{{ item.category }}</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill bar-fill-alt" style="width: {{ "%.2f"|format(item.width) }}%"></div>
+            </div>
+            <div class="bar-value">{{ "%.2f"|format(item.value) }} kg</div>
+          </div>
+        {% endfor %}
+      </div>
+    </article>
+  </section>
+
+  <section class="split-layout">
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <p class="eyebrow">Traceability</p>
+          <h2>Line-level calculation table</h2>
+        </div>
+      </div>
+      <div class="table-wrap table-wrap-tall">
+        <table>
+          <thead>
+            <tr>
+              <th>Description</th>
+              <th>NAICS</th>
+              <th>Spend</th>
+              <th>EF</th>
+              <th>CO2e</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for row in summary.line_results %}
+              <tr>
+                <td>{{ row.description }}</td>
+                <td>{{ row.naics_code }}</td>
+                <td>${{ "%.2f"|format(row.spend_usd or 0) }}</td>
+                <td>{{ row.ef_kg_per_usd or "?" }}</td>
+                <td>{{ "%.4f"|format(row.co2e_kg or 0) }} kg</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <p class="eyebrow">Audit Summary</p>
+          <h2>Generated note</h2>
+        </div>
+      </div>
+      <p class="audit-note">{{ audit_note }}</p>
+    </article>
+  </section>
+{% endblock %}
