@@ -1,0 +1,40 @@
+{
+  "trained_at": "2026-04-29T19:26:59.367629+00:00",
+  "label_count": 45439,
+  "class_count": 24,
+  "classes": [
+    "111110",
+    "221210",
+    "312111",
+    "322219",
+    "322291",
+    "326199",
+    "333318",
+    "423440",
+    "424120",
+    "424130",
+    "424410",
+    "424470",
+    "424480",
+    "424690",
+    "492110",
+    "513210",
+    "518210",
+    "531120",
+    "541430",
+    "541512",
+    "541611",
+    "561720",
+    "561920",
+    "721110"
+  ],
+  "source_file_hashes": {
+    "train.csv": "963774233f56cb37c3efa0d6f98c6d613bb4e102158d035eefe9f35866b1a3ca",
+    "val.csv": "31422953bcca12a36ce585b261f7474d199e374cba7ec210cd33bd565a99074e",
+    "naics_2022.csv": "815dc2bdaf8b781f2ed7bdaf179c1317b8f7b818f9aeec19466364d95455c6eb",
+    "naics_2022_to_2017.csv": "4124b26befc18ddf9cefd3f9a3f8f4ce92e360cef1adc30143c6b312692ea408",
+    "epa_factors_v1_3.csv": "6025a14c4fe16675735efba1683030e4d36011e3973f3c4261f8231aa69c002f"
+  },
+  "vendor_feature_enabled": true,
+  "validation_top1_accuracy": 1.0
+}

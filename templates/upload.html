@@ -13,7 +13,7 @@
       <div class="tag-row">
         <span class="tag">pdfplumber extraction</span>
         <span class="tag">LLM JSON parsing</span>
-        <span class="tag">Company demo flow</span>
+        <span class="tag">Local NAICS model</span>
       </div>
     </div>
 
@@ -26,9 +26,9 @@
       </form>
 
       {% if has_api_key %}
-        <p class="support-copy">API key detected. Extraction and classification are available.</p>
+        <p class="support-copy">API key detected. LLM extraction is available and the local classifier is ready.</p>
       {% else %}
-        <p class="support-copy support-copy-warn">No API key detected. Add it to <code>.env</code> before continuing.</p>
+        <p class="support-copy support-copy-warn">No API key detected. Add it to <code>.env</code> to run extraction. The local classifier itself does not require the API key.</p>
       {% endif %}
     </div>
   </section>
@@ -49,7 +49,7 @@
       </article>
       <article>
         <strong>Classification</strong>
-        <p>Review NAICS suggestions and override any low-confidence items.</p>
+        <p>Review local 2022 NAICS predictions, the 2017 EPA mapping, and any low-confidence items.</p>
       </article>
       <article>
         <strong>Results</strong>

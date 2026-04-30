@@ -5,7 +5,7 @@
     <div>
       <p class="eyebrow">Step 4</p>
       <h1>Results dashboard</h1>
-      <p class="hero-copy">Final emissions output, chart views, and audit traceability for the processed invoice.</p>
+      <p class="hero-copy">Final emissions output after 2022 NAICS prediction, 2017 EPA mapping, factor lookup, and deterministic spend-based calculation.</p>
     </div>
     <div class="page-actions">
       <a href="{{ url_for('classify_page') }}" class="ghost-link">Back to classification</a>
@@ -84,9 +84,11 @@
           <thead>
             <tr>
               <th>Description</th>
-              <th>NAICS</th>
+              <th>2022 NAICS</th>
+              <th>2017 NAICS</th>
               <th>Spend</th>
-              <th>EF</th>
+              <th>Factor</th>
+              <th>Confidence</th>
               <th>CO2e</th>
             </tr>
           </thead>
@@ -94,10 +96,12 @@
             {% for row in summary.line_results %}
               <tr>
                 <td>{{ row.description }}</td>
-                <td>{{ row.naics_code }}</td>
-                <td>${{ "%.2f"|format(row.spend_usd or 0) }}</td>
-                <td>{{ row.ef_kg_per_usd or "?" }}</td>
-                <td>{{ "%.4f"|format(row.co2e_kg or 0) }} kg</td>
+                <td>{{ row.predicted_naics_2022_code }}<br><span class="form-note">{{ row.predicted_naics_2022_title }}</span></td>
+                <td>{{ row.mapped_naics_2017_code or "review" }}<br><span class="form-note">{{ row.mapped_naics_2017_title or "" }}</span></td>
+                <td>${{ "%.2f"|format(row.amount_usd or 0) }}</td>
+                <td>{{ row.factor_kg_co2e_per_2022_usd or "?" }}</td>
+                <td>{{ "%.0f"|format((row.confidence or 0) * 100) }}%</td>
+                <td>{{ "%.4f"|format(row.emissions_kg_co2e or 0) }} kg</td>
               </tr>
             {% endfor %}
           </tbody>

@@ -5,7 +5,7 @@
     <div>
       <p class="eyebrow">Step 3</p>
       <h1>Review NAICS suggestions</h1>
-      <p class="hero-copy">This page is focused only on classification and override decisions.</p>
+      <p class="hero-copy">The model predicts 2022 NAICS codes first, then maps them to the 2017 NAICS codes used by the EPA factor file.</p>
     </div>
     <div class="page-actions">
       <a href="{{ url_for('extract_page') }}" class="ghost-link">Back to extraction</a>
@@ -17,7 +17,7 @@
       <div>
         <p class="eyebrow">Classification</p>
         <h2>Run classification when you are ready</h2>
-        <p>The invoice is already extracted. This next step only sends the line items for NAICS prediction.</p>
+        <p>The invoice is already extracted. This next step runs the local 2022-NAICS model and adds the 2022→2017 EPA mapping.</p>
       </div>
       <form action="{{ url_for('classify_submit') }}" method="post" class="js-loading-form">
         <button type="submit" data-loading-text="Classifying line items...">Classify invoice items</button>
@@ -40,7 +40,8 @@
                 <span class="subtle-label">${{ "%.2f"|format(cls.amount or 0) }}</span>
               </div>
               <div class="summary-meta">
-                <span>{{ top.naics_code }}</span>
+                <span>{{ top.naics_2022_code }}</span>
+                <span>{{ top.naics_2017_code or "No 2017 match" }}</span>
                 <span>{{ "%.0f"|format((top.confidence or 0) * 100) }}%</span>
               </div>
             </summary>
@@ -50,28 +51,33 @@
                 {% for pred in cls.predictions %}
                   <article class="prediction-card">
                     <div>
-                      <strong>{{ pred.naics_code }}</strong>
-                      <p>{{ pred.category_name }}</p>
+                      <strong>{{ pred.naics_2022_code }} → {{ pred.naics_2017_code or "review" }}</strong>
+                      <p>{{ pred.naics_2022_title }}</p>
+                      <p class="form-note">{{ pred.naics_2017_title or "Ambiguous concordance mapping" }}</p>
                     </div>
                     <div class="prediction-side">
                       <span>{{ "%.0f"|format((pred.confidence or 0) * 100) }}%</span>
-                      <span>{{ pred.ef_kg_per_usd or "?" }} kg/$</span>
+                      <span>{{ pred.factor_kg_co2e_per_2022_usd or "?" }} kg/$</span>
                     </div>
                   </article>
                 {% endfor %}
               </div>
 
               <div class="override-panel">
-                <label for="override_{{ loop.index0 }}">Override selected NAICS</label>
+                <label for="override_{{ loop.index0 }}">Override selected 2022 NAICS code</label>
                 <select id="override_{{ loop.index0 }}" name="override_{{ loop.index0 }}">
                   {% for option in naics_options %}
-                    {% set selected_code = cls.confirmed_naics or top.naics_code %}
+                    {% set selected_code = cls.confirmed_naics_2022 or top.naics_2022_code %}
                     <option value="{{ option.code }}" {% if option.code == selected_code %}selected{% endif %}>
                       {{ option.label }}
                     </option>
                   {% endfor %}
                 </select>
-                <p class="form-note">{{ top.rationale }}</p>
+                <p class="form-note">
+                  Status: {{ cls.status }}.
+                  Mapping resolution: {{ top.resolution }}.
+                  {% if cls.requires_review %}This item should be reviewed before trusting the EPA join.{% endif %}
+                </p>
               </div>
             </div>
           </details>

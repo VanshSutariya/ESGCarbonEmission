@@ -1,7 +1,7 @@
 """
 extractor.py — Invoice PDF Extraction
 Step 1: pdfplumber extracts raw text from the PDF.
-Step 2: DeepSeek (via SiliconFlow) parses raw text into structured JSON.
+Step 2: the configured OpenAI-compatible LLM parses raw text into structured JSON.
 Returns a validated invoice dict — works on any clean digital PDF.
 """
 
@@ -60,12 +60,12 @@ def extract_text(pdf_bytes: bytes) -> str:
 def extract_invoice(pdf_bytes: bytes, api_key: str) -> dict:
     """
     Full pipeline: PDF bytes → structured invoice dict.
-    Uses pdfplumber for text extraction + DeepSeek for structured parsing.
+    Uses pdfplumber for text extraction + the configured LLM for structured parsing.
     """
     # Step 1 — extract raw text
     raw_text = extract_text(pdf_bytes)
 
-    # Step 2 — parse with DeepSeek via SiliconFlow
+    # Step 2 — parse with the configured OpenAI-compatible provider
     result = chat_json(
         api_key  = api_key,
         system   = SYSTEM_PROMPT,

@@ -1,0 +1,1151 @@
+naics_2022_code,naics_2022_title,naics_2017_code,naics_2017_title,is_ambiguous
+111110,Soybean Farming,111110,Soybean Farming,False
+111120,Oilseed (except Soybean) Farming,111120,Oilseed (except Soybean) Farming,False
+111130,Dry Pea and Bean Farming,111130,Dry Pea and Bean Farming,False
+111140,Wheat Farming,111140,Wheat Farming,False
+111150,Corn Farming,111150,Corn Farming,False
+111160,Rice Farming,111160,Rice Farming,False
+111191,Oilseed and Grain Combination Farming,111191,Oilseed and Grain Combination Farming,False
+111199,All Other Grain Farming,111199,All Other Grain Farming,False
+111211,Potato Farming,111211,Potato Farming,False
+111219,Other Vegetable (except Potato) and Melon Farming,111219,Other Vegetable (except Potato) and Melon Farming,False
+111310,Orange Groves,111310,Orange Groves,False
+111320,Citrus (except Orange) Groves,111320,Citrus (except Orange) Groves,False
+111331,Apple Orchards,111331,Apple Orchards,False
+111332,Grape Vineyards,111332,Grape Vineyards,False
+111333,Strawberry Farming,111333,Strawberry Farming,False
+111334,Berry (except Strawberry) Farming,111334,Berry (except Strawberry) Farming,False
+111335,Tree Nut Farming,111335,Tree Nut Farming,False
+111336,Fruit and Tree Nut Combination Farming,111336,Fruit and Tree Nut Combination Farming,False
+111339,Other Noncitrus Fruit Farming,111339,Other Noncitrus Fruit Farming,False
+111411,Mushroom Production,111411,Mushroom Production,False
+111419,Other Food Crops Grown Under Cover,111419,Other Food Crops Grown Under Cover,False
+111421,Nursery and Tree Production,111421,Nursery and Tree Production,False
+111422,Floriculture Production,111422,Floriculture Production,False
+111910,Tobacco Farming,111910,Tobacco Farming,False
+111920,Cotton Farming,111920,Cotton Farming,False
+111930,Sugarcane Farming,111930,Sugarcane Farming,False
+111940,Hay Farming,111940,Hay Farming,False
+111991,Sugar Beet Farming,111991,Sugar Beet Farming,False
+111992,Peanut Farming,111992,Peanut Farming,False
+111998,All Other Miscellaneous Crop Farming,111998,All Other Miscellaneous Crop Farming,False
+112111,Beef Cattle Ranching and Farming,112111,Beef Cattle Ranching and Farming,False
+112112,Cattle Feedlots,112112,Cattle Feedlots,False
+112120,Dairy Cattle and Milk Production,112120,Dairy Cattle and Milk Production,False
+112130,Dual-Purpose Cattle Ranching and Farming,112130,Dual-Purpose Cattle Ranching and Farming,False
+112210,Hog and Pig Farming,112210,Hog and Pig Farming,False
+112310,Chicken Egg Production,112310,Chicken Egg Production,False
+112320,Broilers and Other Meat Type Chicken Production,112320,Broilers and Other Meat Type Chicken Production,False
+112330,Turkey Production,112330,Turkey Production,False
+112340,Poultry Hatcheries,112340,Poultry Hatcheries,False
+112390,Other Poultry Production,112390,Other Poultry Production,False
+112410,Sheep Farming,112410,Sheep Farming,False
+112420,Goat Farming,112420,Goat Farming,False
+112511,Finfish Farming and Fish Hatcheries,112511,Finfish Farming and Fish Hatcheries,False
+112512,Shellfish Farming,112512,Shellfish Farming,False
+112519,Other Aquaculture,112519,Other Aquaculture,False
+112910,Apiculture,112910,Apiculture,False
+112920,Horses and Other Equine Production,112920,Horses and Other Equine Production,False
+112930,Fur-Bearing Animal and Rabbit Production,112930,Fur-Bearing Animal and Rabbit Production,False
+112990,All Other Animal Production,112990,All Other Animal Production,False
+113110,Timber Tract Operations,113110,Timber Tract Operations,False
+113210,Forest Nurseries and Gathering of Forest Products,113210,Forest Nurseries and Gathering of Forest Products,False
+113310,Logging,113310,Logging,False
+114111,Finfish Fishing,114111,Finfish Fishing,False
+114112,Shellfish Fishing,114112,Shellfish Fishing,False
+114119,Other Marine Fishing,114119,Other Marine Fishing,False
+114210,Hunting and Trapping,114210,Hunting and Trapping,False
+115111,Cotton Ginning,115111,Cotton Ginning,False
+115112,"Soil Preparation, Planting, and Cultivating",115112,"Soil Preparation, Planting, and Cultivating",False
+115113,"Crop Harvesting, Primarily by Machine",115113,"Crop Harvesting, Primarily by Machine",False
+115114,Postharvest Crop Activities (except Cotton Ginning),115114,Postharvest Crop Activities (except Cotton Ginning),False
+115115,Farm Labor Contractors and Crew Leaders,115115,Farm Labor Contractors and Crew Leaders,False
+115116,Farm Management Services,115116,Farm Management Services,False
+115210,Support Activities for Animal Production,115210,Support Activities for Animal Production,False
+115310,Support Activities for Forestry,115310,Support Activities for Forestry,False
+211120,Crude Petroleum Extraction,211120,Crude Petroleum Extraction,False
+211130,Natural Gas Extraction,211130,Natural Gas Extraction,False
+212114,Surface Coal Mining,212111,Bituminous Coal and Lignite Surface Mining,True
+212114,Surface Coal Mining,212113,Anthracite Mining - anthracite surface mining,True
+212115,Underground Coal Mining,212112,Bituminous Coal Underground Mining,True
+212115,Underground Coal Mining,212113,Anthracite Mining - anthracite underground mining,True
+212210,Iron Ore Mining,212210,Iron Ore Mining,False
+212220,Gold Ore and Silver Ore Mining,212221,Gold Ore Mining,True
+212220,Gold Ore and Silver Ore Mining,212222,Silver Ore Mining,True
+212230,"Copper, Nickel, Lead, and Zinc Mining",212230,"Copper, Nickel, Lead, and Zinc Mining",False
+212290,Other Metal Ore Mining,212291,Uranium-Radium-Vanadium Ore Mining,True
+212290,Other Metal Ore Mining,212299,All Other Metal Ore Mining,True
+212311,Dimension Stone Mining and Quarrying,212311,Dimension Stone Mining and Quarrying,False
+212312,Crushed and Broken Limestone Mining and Quarrying,212312,Crushed and Broken Limestone Mining and Quarrying,False
+212313,Crushed and Broken Granite Mining and Quarrying,212313,Crushed and Broken Granite Mining and Quarrying,False
+212319,Other Crushed and Broken Stone Mining and Quarrying,212319,Other Crushed and Broken Stone Mining and Quarrying,False
+212321,Construction Sand and Gravel Mining,212321,Construction Sand and Gravel Mining,False
+212322,Industrial Sand Mining,212322,Industrial Sand Mining,False
+212323,"Kaolin, Clay, and Ceramic and Refractory Minerals Mining",212324,Kaolin and Ball Clay Mining,True
+212323,"Kaolin, Clay, and Ceramic and Refractory Minerals Mining",212325,Clay and Ceramic and Refractory Minerals Mining,True
+212390,Other Nonmetallic Mineral Mining and Quarrying,212391,"Potash, Soda, and Borate Mineral Mining",True
+212390,Other Nonmetallic Mineral Mining and Quarrying,212392,Phosphate Rock Mining,True
+212390,Other Nonmetallic Mineral Mining and Quarrying,212393,Other Chemical and Fertilizer Mineral Mining,True
+212390,Other Nonmetallic Mineral Mining and Quarrying,212399,All Other Nonmetallic Mineral Mining,True
+213111,Drilling Oil and Gas Wells,213111,Drilling Oil and Gas Wells,False
+213112,Support Activities for Oil and Gas Operations,213112,Support Activities for Oil and Gas Operations,False
+213113,Support Activities for Coal Mining,213113,Support Activities for Coal Mining,False
+213114,Support Activities for Metal Mining,213114,Support Activities for Metal Mining,False
+213115,Support Activities for Nonmetallic Minerals (except Fuels) Mining,213115,Support Activities for Nonmetallic Minerals (except Fuels) Mining,False
+221111,Hydroelectric Power Generation,221111,Hydroelectric Power Generation,False
+221112,Fossil Fuel Electric Power Generation,221112,Fossil Fuel Electric Power Generation,False
+221113,Nuclear Electric Power Generation,221113,Nuclear Electric Power Generation,False
+221114,Solar Electric Power Generation,221114,Solar Electric Power Generation,False
+221115,Wind Electric Power Generation,221115,Wind Electric Power Generation,False
+221116,Geothermal Electric Power Generation,221116,Geothermal Electric Power Generation,False
+221117,Biomass Electric Power Generation,221117,Biomass Electric Power Generation,False
+221118,Other Electric Power Generation,221118,Other Electric Power Generation,False
+221121,Electric Bulk Power Transmission and Control,221121,Electric Bulk Power Transmission and Control,False
+221122,Electric Power Distribution,221122,Electric Power Distribution,False
+221210,Natural Gas Distribution,221210,Natural Gas Distribution,False
+221310,Water Supply and Irrigation Systems,221310,Water Supply and Irrigation Systems,False
+221320,Sewage Treatment Facilities,221320,Sewage Treatment Facilities,False
+221330,Steam and Air-Conditioning Supply,221330,Steam and Air-Conditioning Supply,False
+236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders),False
+236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders),False
+236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders,False
+236118,Residential Remodelers,236118,Residential Remodelers,False
+236210,Industrial Building Construction,236210,Industrial Building Construction,False
+236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction,False
+237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction,False
+237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction,False
+237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction,False
+237210,Land Subdivision,237210,Land Subdivision,False
+237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction",False
+237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction,False
+238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors,False
+238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors,False
+238130,Framing Contractors,238130,Framing Contractors,False
+238140,Masonry Contractors,238140,Masonry Contractors,False
+238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors,False
+238160,Roofing Contractors,238160,Roofing Contractors,False
+238170,Siding Contractors,238170,Siding Contractors,False
+238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors",False
+238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors,False
+238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors",False
+238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors,False
+238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors,False
+238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors,False
+238330,Flooring Contractors,238330,Flooring Contractors,False
+238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors,False
+238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors,False
+238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors,False
+238910,Site Preparation Contractors,238910,Site Preparation Contractors,False
+238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors,False
+311111,Dog and Cat Food Manufacturing,311111,Dog and Cat Food Manufacturing,False
+311119,Other Animal Food Manufacturing,311119,Other Animal Food Manufacturing,False
+311211,Flour Milling,311211,Flour Milling,False
+311212,Rice Milling,311212,Rice Milling,False
+311213,Malt Manufacturing,311213,Malt Manufacturing,False
+311221,Wet Corn Milling and Starch Manufacturing,311221,Wet Corn Milling,False
+311224,Soybean and Other Oilseed Processing,311224,Soybean and Other Oilseed Processing,False
+311225,Fats and Oils Refining and Blending,311225,Fats and Oils Refining and Blending,False
+311230,Breakfast Cereal Manufacturing,311230,Breakfast Cereal Manufacturing,False
+311313,Beet Sugar Manufacturing,311313,Beet Sugar Manufacturing,False
+311314,Cane Sugar Manufacturing,311314,Cane Sugar Manufacturing,False
+311340,Nonchocolate Confectionery Manufacturing,311340,Nonchocolate Confectionery Manufacturing,False
+311351,Chocolate and Confectionery Manufacturing from Cacao Beans,311351,Chocolate and Confectionery Manufacturing from Cacao Beans,False
+311352,Confectionery Manufacturing from Purchased Chocolate,311352,Confectionery Manufacturing from Purchased Chocolate,False
+311411,"Frozen Fruit, Juice, and Vegetable Manufacturing",311411,"Frozen Fruit, Juice, and Vegetable Manufacturing",False
+311412,Frozen Specialty Food Manufacturing,311412,Frozen Specialty Food Manufacturing,False
+311421,Fruit and Vegetable Canning,311421,Fruit and Vegetable Canning,False
+311422,Specialty Canning,311422,Specialty Canning,False
+311423,Dried and Dehydrated Food Manufacturing,311423,Dried and Dehydrated Food Manufacturing,False
+311511,Fluid Milk Manufacturing,311511,Fluid Milk Manufacturing,False
+311512,Creamery Butter Manufacturing,311512,Creamery Butter Manufacturing,False
+311513,Cheese Manufacturing,311513,Cheese Manufacturing,False
+311514,"Dry, Condensed, and Evaporated Dairy Product Manufacturing",311514,"Dry, Condensed, and Evaporated Dairy Product Manufacturing",False
+311520,Ice Cream and Frozen Dessert Manufacturing,311520,Ice Cream and Frozen Dessert Manufacturing,False
+311611,Animal (except Poultry) Slaughtering,311611,Animal (except Poultry) Slaughtering,False
+311612,Meat Processed from Carcasses,311612,Meat Processed from Carcasses,False
+311613,Rendering and Meat Byproduct Processing,311613,Rendering and Meat Byproduct Processing,False
+311615,Poultry Processing,311615,Poultry Processing,False
+311710,Seafood Product Preparation and Packaging,311710,Seafood Product Preparation and Packaging,False
+311811,Retail Bakeries,311811,Retail Bakeries,False
+311812,Commercial Bakeries,311812,Commercial Bakeries,False
+311813,"Frozen Cakes, Pies, and Other Pastries Manufacturing",311813,"Frozen Cakes, Pies, and Other Pastries Manufacturing",False
+311821,Cookie and Cracker Manufacturing,311821,Cookie and Cracker Manufacturing,False
+311824,"Dry Pasta, Dough, and Flour Mixes Manufacturing from Purchased Flour",311824,"Dry Pasta, Dough, and Flour Mixes Manufacturing from Purchased Flour",False
+311830,Tortilla Manufacturing,311830,Tortilla Manufacturing,False
+311911,Roasted Nuts and Peanut Butter Manufacturing,311911,Roasted Nuts and Peanut Butter Manufacturing,False
+311919,Other Snack Food Manufacturing,311919,Other Snack Food Manufacturing,False
+311920,Coffee and Tea Manufacturing,311920,Coffee and Tea Manufacturing,False
+311930,Flavoring Syrup and Concentrate Manufacturing,311930,Flavoring Syrup and Concentrate Manufacturing,False
+311941,"Mayonnaise, Dressing, and Other Prepared Sauce Manufacturing",311941,"Mayonnaise, Dressing, and Other Prepared Sauce Manufacturing",False
+311942,Spice and Extract Manufacturing,311942,Spice and Extract Manufacturing,False
+311991,Perishable Prepared Food Manufacturing,311991,Perishable Prepared Food Manufacturing,False
+311999,All Other Miscellaneous Food Manufacturing,311999,All Other Miscellaneous Food Manufacturing,False
+312111,Soft Drink Manufacturing,312111,Soft Drink Manufacturing,False
+312112,Bottled Water Manufacturing,312112,Bottled Water Manufacturing,False
+312113,Ice Manufacturing,312113,Ice Manufacturing,False
+312120,Breweries,312120,Breweries,False
+312130,Wineries,312130,Wineries,False
+312140,Distilleries,312140,Distilleries,False
+312230,Tobacco Manufacturing,312230,Tobacco Manufacturing,False
+313110,"Fiber, Yarn, and Thread Mills",313110,"Fiber, Yarn, and Thread Mills",False
+313210,Broadwoven Fabric Mills,313210,Broadwoven Fabric Mills,False
+313220,Narrow Fabric Mills and Schiffli Machine Embroidery,313220,Narrow Fabric Mills and Schiffli Machine Embroidery,False
+313230,Nonwoven Fabric Mills,313230,Nonwoven Fabric Mills,False
+313240,Knit Fabric Mills,313240,Knit Fabric Mills,False
+313310,Textile and Fabric Finishing Mills,313310,Textile and Fabric Finishing Mills,False
+313320,Fabric Coating Mills,313320,Fabric Coating Mills,False
+314110,Carpet and Rug Mills,314110,Carpet and Rug Mills,False
+314120,Curtain and Linen Mills,314120,Curtain and Linen Mills,False
+314910,Textile Bag and Canvas Mills,314910,Textile Bag and Canvas Mills,False
+314994,"Rope, Cordage, Twine, Tire Cord, and Tire Fabric Mills",314994,"Rope, Cordage, Twine, Tire Cord, and Tire Fabric Mills",False
+314999,All Other Miscellaneous Textile Product Mills,314999,All Other Miscellaneous Textile Product Mills,False
+315120,Apparel Knitting Mills,315110,Hosiery and Sock Mills,True
+315120,Apparel Knitting Mills,315190,Other Apparel Knitting Mills,True
+315210,Cut and Sew Apparel Contractors,315210,Cut and Sew Apparel Contractors,False
+315250,Cut and Sew Apparel Manufacturing (except Contractors),315220,Men's and Boys' Cut and Sew Apparel Manufacturing,True
+315250,Cut and Sew Apparel Manufacturing (except Contractors),315240,"Women's, Girls', and Infants' Cut and Sew Apparel Manufacturing",True
+315250,Cut and Sew Apparel Manufacturing (except Contractors),315280,Other Cut and Sew Apparel Manufacturing,True
+315990,Apparel Accessories and Other Apparel Manufacturing,315990,Apparel Accessories and Other Apparel Manufacturing,False
+316110,Leather and Hide Tanning and Finishing,316110,Leather and Hide Tanning and Finishing,False
+316210,Footwear Manufacturing,316210,Footwear Manufacturing,False
+316990,Other Leather and Allied Product Manufacturing,316992,Women's Handbag and Purse Manufacturing,True
+316990,Other Leather and Allied Product Manufacturing,316998,All Other Leather Good and Allied Product Manufacturing,True
+321113,Sawmills,321113,Sawmills,False
+321114,Wood Preservation,321114,Wood Preservation,False
+321211,Hardwood Veneer and Plywood Manufacturing,321211,Hardwood Veneer and Plywood Manufacturing,False
+321212,Softwood Veneer and Plywood Manufacturing,321212,Softwood Veneer and Plywood Manufacturing,False
+321215,Engineered Wood Member Manufacturing,321213,Engineered Wood Member (except Truss) Manufacturing,True
+321215,Engineered Wood Member Manufacturing,321214,Truss Manufacturing,True
+321219,Reconstituted Wood Product Manufacturing,321219,Reconstituted Wood Product Manufacturing,False
+321911,Wood Window and Door Manufacturing,321911,Wood Window and Door Manufacturing,False
+321912,"Cut Stock, Resawing Lumber, and Planing",321912,"Cut Stock, Resawing Lumber, and Planing",False
+321918,Other Millwork (including Flooring),321918,Other Millwork (including Flooring),False
+321920,Wood Container and Pallet Manufacturing,321920,Wood Container and Pallet Manufacturing,False
+321991,Manufactured Home (Mobile Home) Manufacturing,321991,Manufactured Home (Mobile Home) Manufacturing,False
+321992,Prefabricated Wood Building Manufacturing,321992,Prefabricated Wood Building Manufacturing,False
+321999,All Other Miscellaneous Wood Product Manufacturing,321999,All Other Miscellaneous Wood Product Manufacturing,False
+322110,Pulp Mills,322110,Pulp Mills,False
+322120,Paper Mills,322121,Paper (except Newsprint) Mills,True
+322120,Paper Mills,322122,Newsprint Mills,True
+322130,Paperboard Mills,322130,Paperboard Mills,False
+322211,Corrugated and Solid Fiber Box Manufacturing,322211,Corrugated and Solid Fiber Box Manufacturing,False
+322212,Folding Paperboard Box Manufacturing,322212,Folding Paperboard Box Manufacturing,False
+322219,Other Paperboard Container Manufacturing,322219,Other Paperboard Container Manufacturing,False
+322220,Paper Bag and Coated and Treated Paper Manufacturing,322220,Paper Bag and Coated and Treated Paper Manufacturing,False
+322230,Stationery Product Manufacturing,322230,Stationery Product Manufacturing,False
+322291,Sanitary Paper Product Manufacturing,322291,Sanitary Paper Product Manufacturing,False
+322299,All Other Converted Paper Product Manufacturing,322299,All Other Converted Paper Product Manufacturing,False
+323111,Commercial Printing (except Screen and Books),323111,Commercial Printing (except Screen and Books),False
+323113,Commercial Screen Printing,323113,Commercial Screen Printing,False
+323117,Books Printing,323117,Books Printing,False
+323120,Support Activites for Printing,323120,Support Activites for Printing,False
+324110,Petroleum Refineries,324110,Petroleum Refineries,False
+324121,Asphalt Paving Mixture and Block Manufacturing,324121,Asphalt Paving Mixture and Block Manufacturing,False
+324122,Asphalt Shingle and Coating Materials Manufacturing,324122,Asphalt Shingle and Coating Materials Manufacturing,False
+324191,Petroleum Lubricating Oil and Grease Manufacturing,324191,Petroleum Lubricating Oil and Grease Manufacturing,False
+324199,All Other Petroleum and Coal Products Manufacturing,324199,All Other Petroleum and Coal Products Manufacturing,False
+325110,Petrochemical Manufacturing,325110,Petrochemical Manufacturing,False
+325120,Industrial Gas Manufacturing,325120,Industrial Gas Manufacturing,False
+325130,Synthetic Dye and Pigment Manufacturing,325130,Synthetic Dye and Pigment Manufacturing,False
+325180,Other Basic Inorganic Chemical Manufacturing,325180,Other Basic Inorganic Chemical Manufacturing,False
+325193,Ethyl Alcohol Manufacturing,325193,Ethyl Alcohol Manufacturing,False
+325194,"Cyclic Crude, Intermediate, and Gum and Wood Chemical Manufacturing",325194,"Cyclic Crude, Intermediate, and Gum and Wood Chemical Manufacturing",False
+325199,All Other Basic Organic Chemical Manufacturing,325199,All Other Basic Organic Chemical Manufacturing,False
+325211,Plastics Material and Resin Manufacturing,325211,Plastics Material and Resin Manufacturing,False
+325212,Synthetic Rubber Manufacturing,325212,Synthetic Rubber Manufacturing,False
+325220,Artificial and Synthetic Fibers and Filaments Manufacturing,325220,Artificial and Synthetic Fibers and Filaments Manufacturing,False
+325311,Nitrogenous Fertilizer Manufacturing,325311,Nitrogenous Fertilizer Manufacturing,False
+325312,Phosphatic Fertilizer Manufacturing,325312,Phosphatic Fertilizer Manufacturing,False
+325314,Fertilizer (Mixing Only) Manufacturing,325314,Fertilizer (Mixing Only) Manufacturing - except compost manufacturing,False
+325315,Compost Manufacturing,325314,Fertilizer (Mixing Only) Manufacturing - compost manufacturing,False
+325320,Pesticide and Other Agricultural Chemical Manufacturing,325320,Pesticide and Other Agricultural Chemical Manufacturing,False
+325411,Medicinal and Botanical Manufacturing,325411,Medicinal and Botanical Manufacturing,False
+325412,Pharmaceutical Preparation Manufacturing,325412,Pharmaceutical Preparation Manufacturing,False
+325413,In-Vitro Diagnostic Substance Manufacturing,325413,In-Vitro Diagnostic Substance Manufacturing,False
+325414,Biological Product (except Diagnostic) Manufacturing,325414,Biological Product (except Diagnostic) Manufacturing,False
+325510,Paint and Coating Manufacturing,325510,Paint and Coating Manufacturing,False
+325520,Adhesive Manufacturing,325520,Adhesive Manufacturing,False
+325611,Soap and Other Detergent Manufacturing,325611,Soap and Other Detergent Manufacturing,False
+325612,Polish and Other Sanitation Good Manufacturing,325612,Polish and Other Sanitation Good Manufacturing,False
+325613,Surface Active Agent Manufacturing,325613,Surface Active Agent Manufacturing,False
+325620,Toilet Preparation Manufacturing,325620,Toilet Preparation Manufacturing,False
+325910,Printing Ink Manufacturing,325910,Printing Ink Manufacturing,False
+325920,Explosives Manufacturing,325920,Explosives Manufacturing,False
+325991,Custom Compounding of Purchased Resins,325991,Custom Compounding of Purchased Resins,False
+325992,"Photographic Film, Paper, Plate, Chemical, and Copy Toner Manufacturing",325992,"Photographic Film, Paper, Plate, and Chemical Manufacturing",False
+325998,All Other Miscellaneous Chemical Product and Preparation Manufacturing,325998,All Other Miscellaneous Chemical Product and Preparation Manufacturing,False
+326111,Plastics Bag and Pouch Manufacturing,326111,Plastics Bag and Pouch Manufacturing,False
+326112,Plastics Packaging Film and Sheet (including Laminated) Manufacturing,326112,Plastics Packaging Film and Sheet (including Laminated) Manufacturing,False
+326113,Unlaminated Plastics Film and Sheet (except Packaging) Manufacturing,326113,Unlaminated Plastics Film and Sheet (except Packaging) Manufacturing,False
+326121,Unlaminated Plastics Profile Shape Manufacturing,326121,Unlaminated Plastics Profile Shape Manufacturing,False
+326122,Plastics Pipe and Pipe Fitting Manufacturing,326122,Plastics Pipe and Pipe Fitting Manufacturing,False
+326130,"Laminated Plastics Plate, Sheet (except Packaging), and Shape Manufacturing",326130,"Laminated Plastics Plate, Sheet (except Packaging), and Shape Manufacturing",False
+326140,Polystyrene Foam Product Manufacturing,326140,Polystyrene Foam Product Manufacturing,False
+326150,Urethane and Other Foam Product (except Polystyrene) Manufacturing,326150,Urethane and Other Foam Product (except Polystyrene) Manufacturing,False
+326160,Plastics Bottle Manufacturing,326160,Plastics Bottle Manufacturing,False
+326191,Plastics Plumbing Fixture Manufacturing,326191,Plastics Plumbing Fixture Manufacturing,False
+326199,All Other Plastics Product Manufacturing,326199,All Other Plastics Product Manufacturing,False
+326211,Tire Manufacturing (except Retreading),326211,Tire Manufacturing (except Retreading),False
+326212,Tire Retreading,326212,Tire Retreading,False
+326220,Rubber and Plastics Hoses and Belting Manufacturing,326220,Rubber and Plastics Hoses and Belting Manufacturing,False
+326291,Rubber Product Manufacturing for Mechanical Use,326291,Rubber Product Manufacturing for Mechanical Use,False
+326299,All Other Rubber Product Manufacturing,326299,All Other Rubber Product Manufacturing,False
+327110,"Pottery, Ceramics, and Plumbing Fixture Manufacturing",327110,"Pottery, Ceramics, and Plumbing Fixture Manufacturing",False
+327120,Clay Building Material and Refractories Manufacturing,327120,Clay Building Material and Refractories Manufacturing,False
+327211,Flat Glass Manufacturing,327211,Flat Glass Manufacturing,False
+327212,Other Pressed and Blown Glass and Glassware Manufacturing,327212,Other Pressed and Blown Glass and Glassware Manufacturing,False
+327213,Glass Container Manufacturing,327213,Glass Container Manufacturing,False
+327215,Glass Product Manufacturing Made of Purchased Glass,327215,Glass Product Manufacturing Made of Purchased Glass,False
+327310,Cement Manufacturing,327310,Cement Manufacturing,False
+327320,Ready-Mix Concrete Manufacturing,327320,Ready-Mix Concrete Manufacturing,False
+327331,Concrete Block and Brick Manufacturing,327331,Concrete Block and Brick Manufacturing,False
+327332,Concrete Pipe Manufacturing,327332,Concrete Pipe Manufacturing,False
+327390,Other Concrete Product Manufacturing,327390,Other Concrete Product Manufacturing,False
+327410,Lime Manufacturing,327410,Lime Manufacturing,False
+327420,Gypsum Product Manufacturing,327420,Gypsum Product Manufacturing,False
+327910,Abrasive Product Manufacturing,327910,Abrasive Product Manufacturing,False
+327991,Cut Stone and Stone Product Manufacturing,327991,Cut Stone and Stone Product Manufacturing,False
+327992,Ground or Treated Mineral and Earth Manufacturing,327992,Ground or Treated Mineral and Earth Manufacturing,False
+327993,Mineral Wool Manufacturing,327993,Mineral Wool Manufacturing,False
+327999,All Other Miscellaneous Nonmetallic Mineral Product Manufacturing,327999,All Other Miscellaneous Nonmetallic Mineral Product Manufacturing,False
+331110,Iron and Steel Mills and Ferroalloy Manufacturing,331110,Iron and Steel Mills and Ferroalloy Manufacturing,False
+331210,Iron and Steel Pipe and Tube Manufacturing from Purchased Steel,331210,Iron and Steel Pipe and Tube Manufacturing from Purchased Steel,False
+331221,Rolled Steel Shape Manufacturing,331221,Rolled Steel Shape Manufacturing,False
+331222,Steel Wire Drawing,331222,Steel Wire Drawing,False
+331313,Alumina Refining and Primary Aluminum Production,331313,Alumina Refining and Primary Aluminum Production,False
+331314,Secondary Smelting and Alloying of Aluminum,331314,Secondary Smelting and Alloying of Aluminum,False
+331315,"Aluminum Sheet, Plate, and Foil Manufacturing",331315,"Aluminum Sheet, Plate, and Foil Manufacturing",False
+331318,"Other Aluminum Rolling, Drawing, and Extruding",331318,"Other Aluminum Rolling, Drawing, and Extruding",False
+331410,Nonferrous Metal (except Aluminum) Smelting and Refining,331410,Nonferrous Metal (except Aluminum) Smelting and Refining,False
+331420,"Copper Rolling, Drawing, Extruding, and Alloying",331420,"Copper Rolling, Drawing, Extruding, and Alloying",False
+331491,"Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding",331491,"Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding",False
+331492,"Secondary Smelting, Refining, and Alloying of Nonferrous Metal (except Copper and Aluminum)",331492,"Secondary Smelting, Refining, and Alloying of Nonferrous Metal (except Copper and Aluminum)",False
+331511,Iron Foundries,331511,Iron Foundries,False
+331512,Steel Investment Foundries,331512,Steel Investment Foundries,False
+331513,Steel Foundries (except Investment),331513,Steel Foundries (except Investment),False
+331523,Nonferrous Metal Die-Casting Foundries,331523,Nonferrous Metal Die-Casting Foundries,False
+331524,Aluminum Foundries (except Die-Casting),331524,Aluminum Foundries (except Die-Casting),False
+331529,Other Nonferrous Metal Foundries (except Die-Casting),331529,Other Nonferrous Metal Foundries (except Die-Casting),False
+332111,Iron and Steel Forging,332111,Iron and Steel Forging,False
+332112,Nonferrous Forging,332112,Nonferrous Forging,False
+332114,Custom Roll Forming,332114,Custom Roll Forming,False
+332117,Powder Metallurgy Part Manufacturing,332117,Powder Metallurgy Part Manufacturing,False
+332119,"Metal Crown, Closure, and Other Metal Stamping (except Automotive)",332119,"Metal Crown, Closure, and Other Metal Stamping (except Automotive)",False
+332215,"Metal Kitchen Cookware, Utensil, Cutlery, and Flatware (except Precious) Manufacturing",332215,"Metal Kitchen Cookware, Utensil, Cutlery, and Flatware (except Precious) Manufacturing",False
+332216,Saw Blade and Handtool Manufacturing,332216,Saw Blade and Handtool Manufacturing,False
+332311,Prefabricated Metal Building and Component Manufacturing,332311,Prefabricated Metal Building and Component Manufacturing,False
+332312,Fabricated Structural Metal Manufacturing,332312,Fabricated Structural Metal Manufacturing,False
+332313,Plate Work Manufacturing,332313,Plate Work Manufacturing,False
+332321,Metal Window and Door Manufacturing,332321,Metal Window and Door Manufacturing,False
+332322,Sheet Metal Work Manufacturing,332322,Sheet Metal Work Manufacturing,False
+332323,Ornamental and Architectural Metal Work Manufacturing,332323,Ornamental and Architectural Metal Work Manufacturing,False
+332410,Power Boiler and Heat Exchanger Manufacturing,332410,Power Boiler and Heat Exchanger Manufacturing,False
+332420,Metal Tank (Heavy Gauge) Manufacturing,332420,Metal Tank (Heavy Gauge) Manufacturing,False
+332431,Metal Can Manufacturing,332431,Metal Can Manufacturing,False
+332439,Other Metal Container Manufacturing,332439,Other Metal Container Manufacturing,False
+332510,Hardware Manufacturing,332510,Hardware Manufacturing,False
+332613,Spring Manufacturing,332613,Spring Manufacturing,False
+332618,Other Fabricated Wire Product Manufacturing,332618,Other Fabricated Wire Product Manufacturing,False
+332710,Machine Shops,332710,Machine Shops,False
+332721,Precision Turned Product Manufacturing,332721,Precision Turned Product Manufacturing,False
+332722,"Bolt, Nut, Screw, Rivet, and Washer Manufacturing",332722,"Bolt, Nut, Screw, Rivet, and Washer Manufacturing",False
+332811,Metal Heat Treating,332811,Metal Heat Treating,False
+332812,"Metal Coating, Engraving (except Jewelry and Silverware), and Allied Services to Manufacturers",332812,"Metal Coating, Engraving (except Jewelry and Silverware), and Allied Services to Manufacturers",False
+332813,"Electroplating, Plating, Polishing, Anodizing, and Coloring",332813,"Electroplating, Plating, Polishing, Anodizing, and Coloring",False
+332911,Industrial Valve Manufacturing,332911,Industrial Valve Manufacturing,False
+332912,Fluid Power Valve and Hose Fitting Manufacturing,332912,Fluid Power Valve and Hose Fitting Manufacturing,False
+332913,Plumbing Fixture Fitting and Trim Manufacturing,332913,Plumbing Fixture Fitting and Trim Manufacturing,False
+332919,Other Metal Valve and Pipe Fitting Manufacturing,332919,Other Metal Valve and Pipe Fitting Manufacturing,False
+332991,Ball and Roller Bearing Manufacturing,332991,Ball and Roller Bearing Manufacturing,False
+332992,Small Arms Ammunition Manufacturing,332992,Small Arms Ammunition Manufacturing,False
+332993,Ammunition (except Small Arms) Manufacturing,332993,Ammunition (except Small Arms) Manufacturing,False
+332994,"Small Arms, Ordnance, and Ordnance Accessories Manufacturing",332994,"Small Arms, Ordnance, and Ordnance Accessories Manufacturing",False
+332996,Fabricated Pipe and Pipe Fitting Manufacturing,332996,Fabricated Pipe and Pipe Fitting Manufacturing,False
+332999,All Other Miscellaneous Fabricated Metal Product Manufacturing,332999,All Other Miscellaneous Fabricated Metal Product Manufacturing,False
+333111,Farm Machinery and Equipment Manufacturing,333111,Farm Machinery and Equipment Manufacturing,False
+333112,Lawn and Garden Tractor and Home Lawn and Garden Equipment Manufacturing,333112,Lawn and Garden Tractor and Home Lawn and Garden Equipment Manufacturing,False
+333120,Construction Machinery Manufacturing,333120,Construction Machinery Manufacturing,False
+333131,Mining Machinery and Equipment Manufacturing,333131,Mining Machinery and Equipment Manufacturing,False
+333132,Oil and Gas Field Machinery and Equipment Manufacturing,333132,Oil and Gas Field Machinery and Equipment Manufacturing,False
+333241,Food Product Machinery Manufacturing,333241,Food Product Machinery Manufacturing,False
+333242,Semiconductor Machinery Manufacturing,333242,Semiconductor Machinery Manufacturing,False
+333243,"Sawmill, Woodworking, and Paper Machinery Manufacturing",333243,"Sawmill, Woodworking, and Paper Machinery Manufacturing",False
+333248,All Other Industrial Machinery Manufacturing,333244,Printing Machinery and Equipment Manufacturing,True
+333248,All Other Industrial Machinery Manufacturing,333249,Other Industrial Machinery Manufacturing,True
+333310,Commercial and Service Industry Machinery Manufacturing,333314,Optical Instrument and Lens Manufacturing,True
+333310,Commercial and Service Industry Machinery Manufacturing,333316,Photographic and Photocopying Equipment Manufacturing,True
+333310,Commercial and Service Industry Machinery Manufacturing,333318,Other Commercial and Service Industry Machinery Manufacturing,True
+333413,Industrial and Commercial Fan and Blower and Air Purification Equipment Manufacturing,333413,Industrial and Commercial Fan and Blower and Air Purification Equipment Manufacturing,False
+333414,Heating Equipment (except Warm Air Furnaces) Manufacturing,333414,Heating Equipment (except Warm Air Furnaces) Manufacturing,False
+333415,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing,333415,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing,False
+333511,Industrial Mold Manufacturing,333511,Industrial Mold Manufacturing,False
+333514,"Special Die and Tool, Die Set, Jig, and Fixture Manufacturing",333514,"Special Die and Tool, Die Set, Jig, and Fixture Manufacturing",False
+333515,Cutting Tool and Machine Tool Accessory Manufacturing,333515,Cutting Tool and Machine Tool Accessory Manufacturing,False
+333517,Machine Tool Manufacturing,333517,Machine Tool Manufacturing,False
+333519,Rolling Mill and Other Metalworking Machinery Manufacturing,333519,Rolling Mill and Other Metalworking Machinery Manufacturing,False
+333611,Turbine and Turbine Generator Set Units Manufacturing,333611,Turbine and Turbine Generator Set Units Manufacturing,False
+333612,"Speed Changer, Industrial High-Speed Drive, and Gear Manufacturing",333612,"Speed Changer, Industrial High-Speed Drive, and Gear Manufacturing",False
+333613,Mechanical Power Transmission Equipment Manufacturing,333613,Mechanical Power Transmission Equipment Manufacturing,False
+333618,Other Engine Equipment Manufacturing,333618,Other Engine Equipment Manufacturing,False
+333912,Air and Gas Compressor Manufacturing,333912,Air and Gas Compressor Manufacturing,False
+333914,"Measuring, Dispensing, and Other Pumping Equipment Manufacturing",333914,"Measuring, Dispensing, and Other Pumping Equipment Manufacturing",False
+333921,Elevator and Moving Stairway Manufacturing,333921,Elevator and Moving Stairway Manufacturing,False
+333922,Conveyor and Conveying Equipment Manufacturing,333922,Conveyor and Conveying Equipment Manufacturing,False
+333923,"Overhead Traveling Crane, Hoist, and Monorail System Manufacturing",333923,"Overhead Traveling Crane, Hoist, and Monorail System Manufacturing",False
+333924,"Industrial Truck, Tractor, Trailer, and Stacker Machinery Manufacturing",333924,"Industrial Truck, Tractor, Trailer, and Stacker Machinery Manufacturing",False
+333991,Power-Driven Handtool Manufacturing,333991,Power-Driven Handtool Manufacturing,False
+333992,Welding and Soldering Equipment Manufacturing,333992,Welding and Soldering Equipment Manufacturing,False
+333993,Packaging Machinery Manufacturing,333993,Packaging Machinery Manufacturing,False
+333994,Industrial Process Furnace and Oven Manufacturing,333994,Industrial Process Furnace and Oven Manufacturing,False
+333995,Fluid Power Cylinder and Actuator Manufacturing,333995,Fluid Power Cylinder and Actuator Manufacturing,False
+333996,Fluid Power Pump and Motor Manufacturing,333996,Fluid Power Pump and Motor Manufacturing,False
+333998,All Other Miscellaneous General Purpose Machinery Manufacturing,333997,Scale and Balance Manufacturing,True
+333998,All Other Miscellaneous General Purpose Machinery Manufacturing,333999,All Other Miscellaneous General Purpose Machinery Manufacturing,True
+334111,Electronic Computer Manufacturing,334111,Electronic Computer Manufacturing,False
+334112,Computer Storage Device Manufacturing,334112,Computer Storage Device Manufacturing,False
+334118,Computer Terminal and Other Computer Peripheral Equipment Manufacturing,334118,Computer Terminal and Other Computer Peripheral Equipment Manufacturing,False
+334210,Telephone Apparatus Manufacturing,334210,Telephone Apparatus Manufacturing,False
+334220,Radio and Television Broadcasting and Wireless Communications Equipment Manufacturing,334220,Radio and Television Broadcasting and Wireless Communications Equipment Manufacturing,False
+334290,Other Communications Equipment Manufacturing,334290,Other Communications Equipment Manufacturing,False
+334310,Audio and Video Equipment Manufacturing,334310,Audio and Video Equipment Manufacturing,False
+334412,Bare Printed Circuit Board Manufacturing,334412,Bare Printed Circuit Board Manufacturing,False
+334413,Semiconductor and Related Device Manufacturing,334413,Semiconductor and Related Device Manufacturing,False
+334416,"Capacitor, Resistor, Coil, Transformer, and Other Inductor Manufacturing",334416,"Capacitor, Resistor, Coil, Transformer, and Other Inductor Manufacturing",False
+334417,Electronic Connector Manufacturing,334417,Electronic Connector Manufacturing,False
+334418,Printed Circuit Assembly (Electronic Assembly) Manufacturing,334418,Printed Circuit Assembly (Electronic Assembly) Manufacturing,False
+334419,Other Electronic Component Manufacturing,334419,Other Electronic Component Manufacturing,False
+334510,Electromedical and Electrotherapeutic Apparatus Manufacturing,334510,Electromedical and Electrotherapeutic Apparatus Manufacturing,False
+334511,"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical System and Instrument Manufacturing",334511,"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical System and Instrument Manufacturing",False
+334512,"Automatic Environmental Control Manufacturing for Residential, Commercial, and Appliance Use",334512,"Automatic Environmental Control Manufacturing for Residential, Commercial, and Appliance Use",False
+334513,"Instruments and Related Products Manufacturing for Measuring, Displaying, and Controlling Industrial Process Variables",334513,"Instruments and Related Products Manufacturing for Measuring, Displaying, and Controlling Industrial Process Variables",False
+334514,Totalizing Fluid Meter and Counting Device Manufacturing,334514,Totalizing Fluid Meter and Counting Device Manufacturing,False
+334515,Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals,334515,Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals,False
+334516,Analytical Laboratory Instrument Manufacturing,334516,Analytical Laboratory Instrument Manufacturing,False
+334517,Irradiation Apparatus Manufacturing,334517,Irradiation Apparatus Manufacturing,False
+334519,Other Measuring and Controlling Device Manufacturing,334519,Other Measuring and Controlling Device Manufacturing,False
+334610,Manufacturing and Reproducing Magnetic and Optical Media,334613,Blank Magnetic and Optical Recording Media Manufacturing,True
+334610,Manufacturing and Reproducing Magnetic and Optical Media,334614,"Software and Other Prerecorded Compact Disc, Tape, and Record Reproducing",True
+335131,Residential Electric Lighting Fixture Manufacturing,335121,Residential Electric Lighting Fixture Manufacturing,False
+335132,"Commercial, Industrial, and Institutional Electric Lighting Fixture Manufacturing",335122,"Commercial, Industrial, and Institutional Electric Lighting Fixture Manufacturing",False
+335139,Electric Lamp Bulb and Other Lighting Equipment Manufacturing,335110,Electric Lamp Bulb and Part Manufacturing,True
+335139,Electric Lamp Bulb and Other Lighting Equipment Manufacturing,335129,Other Lighting Equipment Manufacturing,True
+335210,Small Electrical Appliance Manufacturing,335210,Small Electrical Appliance Manufacturing,False
+335220,Major Household Appliance Manufacturing,335220,Major Household Appliance Manufacturing,False
+335311,"Power, Distribution, and Specialty Transformer Manufacturing",335311,"Power, Distribution, and Specialty Transformer Manufacturing",False
+335312,Motor and Generator Manufacturing,335312,Motor and Generator Manufacturing,False
+335313,Switchgear and Switchboard Apparatus Manufacturing,335313,Switchgear and Switchboard Apparatus Manufacturing,False
+335314,Relay and Industrial Control Manufacturing,335314,Relay and Industrial Control Manufacturing,False
+335910,Battery Manufacturing,335911,Storage Battery Manufacturing,True
+335910,Battery Manufacturing,335912,Primary Battery Manufacturing,True
+335921,Fiber Optic Cable Manufacturing,335921,Fiber Optic Cable Manufacturing,False
+335929,Other Communication and Energy Wire Manufacturing,335929,Other Communication and Energy Wire Manufacturing,False
+335931,Current-Carrying Wiring Device Manufacturing,335931,Current-Carrying Wiring Device Manufacturing,False
+335932,Noncurrent-Carrying Wiring Device Manufacturing,335932,Noncurrent-Carrying Wiring Device Manufacturing,False
+335991,Carbon and Graphite Product Manufacturing,335991,Carbon and Graphite Product Manufacturing,False
+335999,All Other Miscellaneous Electrical Equipment and Component Manufacturing,335999,All Other Miscellaneous Electrical Equipment and Component Manufacturing,False
+336110,Automobile and Light Duty Motor Vehicle Manufacturing,336111,Automobile Manufacturing,True
+336110,Automobile and Light Duty Motor Vehicle Manufacturing,336112,Light Truck and Utility Vehicle Manufacturing,True
+336120,Heavy Duty Truck Manufacturing,336120,Heavy Duty Truck Manufacturing,False
+336211,Motor Vehicle Body Manufacturing,336211,Motor Vehicle Body Manufacturing,False
+336212,Truck Trailer Manufacturing,336212,Truck Trailer Manufacturing,False
+336213,Motor Home Manufacturing,336213,Motor Home Manufacturing,False
+336214,Travel Trailer and Camper Manufacturing,336214,Travel Trailer and Camper Manufacturing,False
+336310,Motor Vehicle Gasoline Engine and Engine Parts Manufacturing,336310,Motor Vehicle Gasoline Engine and Engine Parts Manufacturing,False
+336320,Motor Vehicle Electrical and Electronic Equipment Manufacturing,336320,Motor Vehicle Electrical and Electronic Equipment Manufacturing,False
+336330,Motor Vehicle Steering and Suspension Components (except Spring) Manufacturing,336330,Motor Vehicle Steering and Suspension Components (except Spring) Manufacturing,False
+336340,Motor Vehicle Brake System Manufacturing,336340,Motor Vehicle Brake System Manufacturing,False
+336350,Motor Vehicle Transmission and Power Train Parts Manufacturing,336350,Motor Vehicle Transmission and Power Train Parts Manufacturing,False
+336360,Motor Vehicle Seating and Interior Trim Manufacturing,336360,Motor Vehicle Seating and Interior Trim Manufacturing,False
+336370,Motor Vehicle Metal Stamping,336370,Motor Vehicle Metal Stamping,False
+336390,Other Motor Vehicle Parts Manufacturing,336390,Other Motor Vehicle Parts Manufacturing,False
+336411,Aircraft Manufacturing,336411,Aircraft Manufacturing,False
+336412,Aircraft Engine and Engine Parts Manufacturing,336412,Aircraft Engine and Engine Parts Manufacturing,False
+336413,Other Aircraft Parts and Auxiliary Equipment Manufacturing,336413,Other Aircraft Parts and Auxiliary Equipment Manufacturing,False
+336414,Guided Missile and Space Vehicle Manufacturing,336414,Guided Missile and Space Vehicle Manufacturing,False
+336415,Guided Missile and Space Vehicle Propulsion Unit and Propulsion Unit Parts Manufacturing,336415,Guided Missile and Space Vehicle Propulsion Unit and Propulsion Unit Parts Manufacturing,False
+336419,Other Guided Missile and Space Vehicle Parts and Auxiliary Equipment Manufacturing,336419,Other Guided Missile and Space Vehicle Parts and Auxiliary Equipment Manufacturing,False
+336510,Railroad Rolling Stock Manufacturing,336510,Railroad Rolling Stock Manufacturing,False
+336611,Ship Building and Repairing,336611,Ship Building and Repairing,False
+336612,Boat Building,336612,Boat Building,False
+336991,"Motorcycle, Bicycle, and Parts Manufacturing",336991,"Motorcycle, Bicycle, and Parts Manufacturing",False
+336992,"Military Armored Vehicle, Tank, and Tank Component Manufacturing",336992,"Military Armored Vehicle, Tank, and Tank Component Manufacturing",False
+336999,All Other Transportation Equipment Manufacturing,336999,All Other Transportation Equipment Manufacturing,False
+337110,Wood Kitchen Cabinet and Countertop Manufacturing,337110,Wood Kitchen Cabinet and Countertop Manufacturing,False
+337121,Upholstered Household Furniture Manufacturing,337121,Upholstered Household Furniture Manufacturing,False
+337122,Nonupholstered Wood Household Furniture Manufacturing,337122,Nonupholstered Wood Household Furniture Manufacturing,False
+337126,Household Furniture (except Wood and Upholstered) Manufacturing,337124,Metal Household Furniture Manufacturing,True
+337126,Household Furniture (except Wood and Upholstered) Manufacturing,337125,Household Furniture (except Wood and Metal) Manufacturing,True
+337127,Institutional Furniture Manufacturing,337127,Institutional Furniture Manufacturing,False
+337211,Wood Office Furniture Manufacturing,337211,Wood Office Furniture Manufacturing,False
+337212,Custom Architectural Woodwork and Millwork Manufacturing,337212,Custom Architectural Woodwork and Millwork Manufacturing,False
+337214,Office Furniture (except Wood) Manufacturing,337214,Office Furniture (except Wood) Manufacturing,False
+337215,"Showcase, Partition, Shelving, and Locker Manufacturing",337215,"Showcase, Partition, Shelving, and Locker Manufacturing",False
+337910,Mattress Manufacturing,337910,Mattress Manufacturing,False
+337920,Blind and Shade Manufacturing,337920,Blind and Shade Manufacturing,False
+339112,Surgical and Medical Instrument Manufacturing,339112,Surgical and Medical Instrument Manufacturing,False
+339113,Surgical Appliance and Supplies Manufacturing,339113,Surgical Appliance and Supplies Manufacturing,False
+339114,Dental Equipment and Supplies Manufacturing,339114,Dental Equipment and Supplies Manufacturing,False
+339115,Ophthalmic Goods Manufacturing,339115,Ophthalmic Goods Manufacturing,False
+339116,Dental Laboratories,339116,Dental Laboratories,False
+339910,Jewelry and Silverware Manufacturing,339910,Jewelry and Silverware Manufacturing,False
+339920,Sporting and Athletic Goods Manufacturing,339920,Sporting and Athletic Goods Manufacturing,False
+339930,"Doll, Toy, and Game Manufacturing",339930,"Doll, Toy, and Game Manufacturing",False
+339940,Office Supplies (except Paper) Manufacturing,339940,Office Supplies (except Paper) Manufacturing,False
+339950,Sign Manufacturing,339950,Sign Manufacturing,False
+339991,"Gasket, Packing, and Sealing Device Manufacturing",339991,"Gasket, Packing, and Sealing Device Manufacturing",False
+339992,Musical Instrument Manufacturing,339992,Musical Instrument Manufacturing,False
+339993,"Fastener, Button, Needle, and Pin Manufacturing",339993,"Fastener, Button, Needle, and Pin Manufacturing",False
+339994,"Broom, Brush, and Mop Manufacturing",339994,"Broom, Brush, and Mop Manufacturing",False
+339995,Burial Casket Manufacturing,339995,Burial Casket Manufacturing,False
+339999,All Other Miscellaneous Manufacturing,339999,All Other Miscellaneous Manufacturing,False
+423110,Automobile and Other Motor Vehicle Merchant Wholesalers,423110,Automobile and Other Motor Vehicle Merchant Wholesalers,False
+423120,Motor Vehicle Supplies and New Parts Merchant Wholesalers,423120,Motor Vehicle Supplies and New Parts Merchant Wholesalers,False
+423130,Tire and Tube Merchant Wholesalers,423130,Tire and Tube Merchant Wholesalers,False
+423140,Motor Vehicle Parts (Used) Merchant Wholesalers,423140,Motor Vehicle Parts (Used) Merchant Wholesalers,False
+423210,Furniture Merchant Wholesalers,423210,Furniture Merchant Wholesalers,False
+423220,Home Furnishing Merchant Wholesalers,423220,Home Furnishing Merchant Wholesalers,False
+423310,"Lumber, Plywood, Millwork, and Wood Panel Merchant Wholesalers",423310,"Lumber, Plywood, Millwork, and Wood Panel Merchant Wholesalers",False
+423320,"Brick, Stone, and Related Construction Material Merchant Wholesalers",423320,"Brick, Stone, and Related Construction Material Merchant Wholesalers",False
+423330,"Roofing, Siding, and Insulation Material Merchant Wholesalers",423330,"Roofing, Siding, and Insulation Material Merchant Wholesalers",False
+423390,Other Construction Material Merchant Wholesalers,423390,Other Construction Material Merchant Wholesalers,False
+423410,Photographic Equipment and Supplies Merchant Wholesalers,423410,Photographic Equipment and Supplies Merchant Wholesalers,False
+423420,Office Equipment Merchant Wholesalers,423420,Office Equipment Merchant Wholesalers,False
+423430,Computer and Computer Peripheral Equipment and Software Merchant Wholesalers,423430,Computer and Computer Peripheral Equipment and Software Merchant Wholesalers,False
+423440,Other Commercial Equipment Merchant Wholesalers,423440,Other Commercial Equipment Merchant Wholesalers,False
+423450,"Medical, Dental, and Hospital Equipment and Supplies Merchant Wholesalers",423450,"Medical, Dental, and Hospital Equipment and Supplies Merchant Wholesalers",False
+423460,Ophthalmic Goods Merchant Wholesalers,423460,Ophthalmic Goods Merchant Wholesalers,False
+423490,Other Professional Equipment and Supplies Merchant Wholesalers,423490,Other Professional Equipment and Supplies Merchant Wholesalers,False
+423510,Metal Service Centers and Other Metal Merchant Wholesalers,423510,Metal Service Centers and Other Metal Merchant Wholesalers,False
+423520,Coal and Other Mineral and Ore Merchant Wholesalers,423520,Coal and Other Mineral and Ore Merchant Wholesalers,False
+423610,"Electrical Apparatus and Equipment, Wiring Supplies, and Related Equipment Merchant Wholesalers",423610,"Electrical Apparatus and Equipment, Wiring Supplies, and Related Equipment Merchant Wholesalers",False
+423620,"Household Appliances, Electric Housewares, and Consumer Electronics Merchant Wholesalers",423620,"Household Appliances, Electric Housewares, and Consumer Electronics Merchant Wholesalers",False
+423690,Other Electronic Parts and Equipment Merchant Wholesalers,423690,Other Electronic Parts and Equipment Merchant Wholesalers,False
+423710,Hardware Merchant Wholesalers,423710,Hardware Merchant Wholesalers,False
+423720,Plumbing and Heating Equipment and Supplies (Hydronics) Merchant Wholesalers,423720,Plumbing and Heating Equipment and Supplies (Hydronics) Merchant Wholesalers,False
+423730,Warm Air Heating and Air-Conditioning Equipment and Supplies Merchant Wholesalers,423730,Warm Air Heating and Air-Conditioning Equipment and Supplies Merchant Wholesalers,False
+423740,Refrigeration Equipment and Supplies Merchant Wholesalers,423740,Refrigeration Equipment and Supplies Merchant Wholesalers,False
+423810,Construction and Mining (except Oil Well) Machinery and Equipment Merchant Wholesalers,423810,Construction and Mining (except Oil Well) Machinery and Equipment Merchant Wholesalers,False
+423820,Farm and Garden Machinery and Equipment Merchant Wholesalers,423820,Farm and Garden Machinery and Equipment Merchant Wholesalers,False
+423830,Industrial Machinery and Equipment Merchant Wholesalers,423830,Industrial Machinery and Equipment Merchant Wholesalers,False
+423840,Industrial Supplies Merchant Wholesalers,423840,Industrial Supplies Merchant Wholesalers,False
+423850,Service Establishment Equipment and Supplies Merchant Wholesalers,423850,Service Establishment Equipment and Supplies Merchant Wholesalers,False
+423860,Transportation Equipment and Supplies (except Motor Vehicle) Merchant Wholesalers,423860,Transportation Equipment and Supplies (except Motor Vehicle) Merchant Wholesalers,False
+423910,Sporting and Recreational Goods and Supplies Merchant Wholesalers,423910,Sporting and Recreational Goods and Supplies Merchant Wholesalers,False
+423920,Toy and Hobby Goods and Supplies Merchant Wholesalers,423920,Toy and Hobby Goods and Supplies Merchant Wholesalers,False
+423930,Recyclable Material Merchant Wholesalers,423930,Recyclable Material Merchant Wholesalers,False
+423940,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",423940,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",False
+423990,Other Miscellaneous Durable Goods Merchant Wholesalers,423990,Other Miscellaneous Durable Goods Merchant Wholesalers,False
+424110,Printing and Writing Paper Merchant Wholesalers,424110,Printing and Writing Paper Merchant Wholesalers,False
+424120,Stationery and Office Supplies Merchant Wholesalers,424120,Stationery and Office Supplies Merchant Wholesalers,False
+424130,Industrial and Personal Service Paper Merchant Wholesalers,424130,Industrial and Personal Service Paper Merchant Wholesalers,False
+424210,Drugs and Druggists' Sundries Merchant Wholesalers,424210,Drugs and Druggists' Sundries Merchant Wholesalers,False
+424310,"Piece Goods, Notions, and Other Dry Goods Merchant Wholesalers",424310,"Piece Goods, Notions, and Other Dry Goods Merchant Wholesalers",False
+424340,Footwear Merchant Wholesalers,424340,Footwear Merchant Wholesalers,False
+424350,Clothing and Clothing Accessories Merchant Wholesalers,424320,Men's and Boys' Clothing and Furnishings Merchant Wholesalers,True
+424350,Clothing and Clothing Accessories Merchant Wholesalers,424330,"Women's, Children's, and Infants' Clothing and Accessories Merchant Wholesalers",True
+424410,General Line Grocery Merchant Wholesalers,424410,General Line Grocery Merchant Wholesalers,False
+424420,Packaged Frozen Food Merchant Wholesalers,424420,Packaged Frozen Food Merchant Wholesalers,False
+424430,Dairy Product (except Dried or Canned) Merchant Wholesalers,424430,Dairy Product (except Dried or Canned) Merchant Wholesalers,False
+424440,Poultry and Poultry Product Merchant Wholesalers,424440,Poultry and Poultry Product Merchant Wholesalers,False
+424450,Confectionery Merchant Wholesalers,424450,Confectionery Merchant Wholesalers,False
+424460,Fish and Seafood Merchant Wholesalers,424460,Fish and Seafood Merchant Wholesalers,False
+424470,Meat and Meat Product Merchant Wholesalers,424470,Meat and Meat Product Merchant Wholesalers,False
+424480,Fresh Fruit and Vegetable Merchant Wholesalers,424480,Fresh Fruit and Vegetable Merchant Wholesalers,False
+424490,Other Grocery and Related Products Merchant Wholesalers,424490,Other Grocery and Related Products Merchant Wholesalers,False
+424510,Grain and Field Bean Merchant Wholesalers,424510,Grain and Field Bean Merchant Wholesalers,False
+424520,Livestock Merchant Wholesalers,424520,Livestock Merchant Wholesalers,False
+424590,Other Farm Product Raw Material Merchant Wholesalers,424590,Other Farm Product Raw Material Merchant Wholesalers,False
+424610,Plastics Materials and Basic Forms and Shapes Merchant Wholesalers,424610,Plastics Materials and Basic Forms and Shapes Merchant Wholesalers,False
+424690,Other Chemical and Allied Products Merchant Wholesalers,424690,Other Chemical and Allied Products Merchant Wholesalers,False
+424710,Petroleum Bulk Stations and Terminals,424710,Petroleum Bulk Stations and Terminals,False
+424720,Petroleum and Petroleum Products Merchant Wholesalers (except Bulk Stations and Terminals),424720,Petroleum and Petroleum Products Merchant Wholesalers (except Bulk Stations and Terminals),False
+424810,Beer and Ale Merchant Wholesalers,424810,Beer and Ale Merchant Wholesalers,False
+424820,Wine and Distilled Alcoholic Beverage Merchant Wholesalers,424820,Wine and Distilled Alcoholic Beverage Merchant Wholesalers,False
+424910,Farm Supplies Merchant Wholesalers,424910,Farm Supplies Merchant Wholesalers,False
+424920,"Book, Periodical, and Newspaper Merchant Wholesalers",424920,"Book, Periodical, and Newspaper Merchant Wholesalers",False
+424930,"Flower, Nursery Stock, and Florists' Supplies Merchant Wholesalers",424930,"Flower, Nursery Stock, and Florists' Supplies Merchant Wholesalers",False
+424940,Tobacco Product and Electronic Cigarette Merchant Wholesalers,424940,Tobacco and Tobacco Product Merchant Wholesalers,False
+424950,"Paint, Varnish, and Supplies Merchant Wholesalers",424950,"Paint, Varnish, and Supplies Merchant Wholesalers",False
+424990,Other Miscellaneous Nondurable Goods Merchant Wholesalers,424990,Other Miscellaneous Nondurable Goods Merchant Wholesalers,False
+425120,Wholesale Trade Agents and Brokers,425110,Business to Business Electronic Markets,True
+425120,Wholesale Trade Agents and Brokers,425120,Wholesale Trade Agents and Brokers,True
+441110,New Car Dealers,441110,New Car Dealers,False
+441120,Used Car Dealers,441120,Used Car Dealers,False
+441210,Recreational Vehicle Dealers,441210,Recreational Vehicle Dealers,False
+441222,Boat Dealers,441222,Boat Dealers,False
+441227,"Motorcycle, ATV, and All Other Motor Vehicle Dealers",441228,"Motorcycle, ATV, and All Other Motor Vehicle Dealers",True
+441227,"Motorcycle, ATV, and All Other Motor Vehicle Dealers",454110,Electronic Shopping and Mail-Order Houses,True
+441330,Automotive Parts and Accessories Retailers,441310,Automotive Parts and Accessories Stores,True
+441330,Automotive Parts and Accessories Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+441330,Automotive Parts and Accessories Retailers,454390,Other Direct Selling Establishments,True
+441340,Tire Dealers,441320,Tire Dealers,True
+441340,Tire Dealers,454110,Electronic Shopping and Mail-Order Houses,True
+441340,Tire Dealers,454390,Other Direct Selling Establishments,True
+444110,Home Centers,444110,Home Centers,False
+444120,Paint and Wallpaper Retailers,444120,Paint and Wallpaper Stores,False
+444140,Hardware Retailers,444130,Hardware Stores,True
+444140,Hardware Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+444140,Hardware Retailers,454390,Other Direct Selling Establishments,True
+444180,Other Building Material Dealers,444190,Other Building Material Dealers,True
+444180,Other Building Material Dealers,454110,Electronic Shopping and Mail-Order Houses,True
+444180,Other Building Material Dealers,454390,Other Direct Selling Establishments,True
+444230,Outdoor Power Equipment Retailers,444210,Outdoor Power Equipment Stores,True
+444230,Outdoor Power Equipment Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+444230,Outdoor Power Equipment Retailers,454390,Other Direct Selling Establishments,True
+444240,"Nursery, Garden Center, and Farm Supply Retailers",444220,"Nursery, Garden Center, and Farm Supply Stores",True
+444240,"Nursery, Garden Center, and Farm Supply Retailers",454110,Electronic Shopping and Mail-Order Houses,True
+444240,"Nursery, Garden Center, and Farm Supply Retailers",454390,Other Direct Selling Establishments,True
+445110,Supermarkets and Other Grocery Retailers (except Convenience Retailers),445110,Supermarkets and Other Grocery (except Convenience) Stores,False
+445131,Convenience Retailers,445120,Convenience Stores,True
+445131,Convenience Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+445131,Convenience Retailers,454390,Other Direct Selling Establishments,True
+445132,Vending Machine Operators,454210,Vending Machine Operators,False
+445230,Fruit and Vegetable Retailers,445230,Fruit and Vegetable Markets,False
+445240,Meat Retailers,445210,Meat Markets,True
+445240,Meat Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+445240,Meat Retailers,454390,Other Direct Selling Establishments,True
+445250,Fish and Seafood Retailers,445220,Fish and Seafood Markets,True
+445250,Fish and Seafood Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+445250,Fish and Seafood Retailers,454390,Other Direct Selling Establishments,True
+445291,Baked Goods Retailers,445291,Baked Goods Stores,False
+445292,Confectionery and Nut Retailers,445292,Confectionery and Nut Stores,False
+445298,All Other Specialty Food Retailers,445299,All Other Specialty Food Stores,True
+445298,All Other Specialty Food Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+445298,All Other Specialty Food Retailers,454390,Other Direct Selling Establishments,True
+445320,"Beer, Wine, and Liquor Retailers",445310,"Beer, Wine, and Liquor Stores",True
+445320,"Beer, Wine, and Liquor Retailers",454110,Electronic Shopping and Mail-Order Houses,True
+445320,"Beer, Wine, and Liquor Retailers",454390,Other Direct Selling Establishments,True
+449110,Furniture Retailers,442110,Furniture Stores,True
+449110,Furniture Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+449110,Furniture Retailers,454390,Other Direct Selling Establishments,True
+449121,Floor Covering Retailers,442210,Floor Covering Stores,True
+449121,Floor Covering Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+449121,Floor Covering Retailers,454390,Other Direct Selling Establishments,True
+449122,Window Treatment Retailers,442291,Window Treatment Stores,True
+449122,Window Treatment Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+449122,Window Treatment Retailers,454390,Other Direct Selling Establishments,True
+449129,All Other Home Furnishings Retailers,442299,All Other Home Furnishings Stores,True
+449129,All Other Home Furnishings Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+449129,All Other Home Furnishings Retailers,454390,Other Direct Selling Establishments,True
+449210,Electronics and Appliance Retailers,443141,Household Appliance Stores,True
+449210,Electronics and Appliance Retailers,443142,Electronics Stores,True
+449210,Electronics and Appliance Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+449210,Electronics and Appliance Retailers,454390,Other Direct Selling Establishments,True
+455110,Department Stores,452210,Department Stores,True
+455110,Department Stores,454110,Electronic Shopping and Mail-Order Houses,True
+455211,Warehouse Clubs and Supercenters,452311,Warehouse Clubs and Supercenters,True
+455211,Warehouse Clubs and Supercenters,454110,Electronic Shopping and Mail-Order Houses,True
+455219,All Other General Merchandise Retailers,452319,All Other General Merchandise Stores,True
+455219,All Other General Merchandise Retailers,453998,All Other Miscellaneous Store Retailers (except Tobacco Stores) - general merchandise auction houses,True
+455219,All Other General Merchandise Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+455219,All Other General Merchandise Retailers,454390,Other Direct Selling Establishments,True
+456110,Pharmacies and Drug Retailers,446110,Pharmacies and Drug Stores,True
+456110,Pharmacies and Drug Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+456110,Pharmacies and Drug Retailers,454390,Other Direct Selling Establishments,True
+456120,"Cosmetics, Beauty Supplies, and Perfume Retailers",446120,"Cosmetics, Beauty Supplies, and Perfume Stores",True
+456120,"Cosmetics, Beauty Supplies, and Perfume Retailers",454110,Electronic Shopping and Mail-Order Houses,True
+456120,"Cosmetics, Beauty Supplies, and Perfume Retailers",454390,Other Direct Selling Establishments,True
+456130,Optical Goods Retailers,446130,Optical Goods Stores,True
+456130,Optical Goods Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+456130,Optical Goods Retailers,454390,Other Direct Selling Establishments,True
+456191,Food (Health) Supplement Retailers,446191,Food (Health) Supplement Stores,True
+456191,Food (Health) Supplement Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+456191,Food (Health) Supplement Retailers,454390,Other Direct Selling Establishments,True
+456199,All Other Health and Personal Care Retailers,446199,All Other Health and Personal Care Stores,True
+456199,All Other Health and Personal Care Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+456199,All Other Health and Personal Care Retailers,454390,Other Direct Selling Establishments,True
+457110,Gasoline Stations with Convenience Stores,447110,Gasoline Stations with Convenience Stores,False
+457120,Other Gasoline Stations,447190,Other Gasoline Stations,False
+457210,Fuel Dealers,454310,Fuel Dealers,False
+458110,Clothing and Clothing Accessories Retailers,448110,Men's Clothing Stores,True
+458110,Clothing and Clothing Accessories Retailers,448120,Women's Clothing Stores,True
+458110,Clothing and Clothing Accessories Retailers,448130,Children's and Infants' Clothing Stores,True
+458110,Clothing and Clothing Accessories Retailers,448140,Family Clothing Stores,True
+458110,Clothing and Clothing Accessories Retailers,448150,Clothing Accessories Stores,True
+458110,Clothing and Clothing Accessories Retailers,448190,Other Clothing Stores,True
+458110,Clothing and Clothing Accessories Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+458110,Clothing and Clothing Accessories Retailers,454390,Other Direct Selling Establishments,True
+458210,Shoe Retailers,448210,Shoe Stores,True
+458210,Shoe Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+458210,Shoe Retailers,454390,Other Direct Selling Establishments,True
+458310,Jewelry Retailers,448310,Jewelry Stores,True
+458310,Jewelry Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+458310,Jewelry Retailers,454390,Other Direct Selling Establishments,True
+458320,Luggage and Leather Goods Retailers,448320,Luggage and Leather Goods Stores,True
+458320,Luggage and Leather Goods Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+458320,Luggage and Leather Goods Retailers,454390,Other Direct Selling Establishments,True
+459110,Sporting Goods Retailers,451110,Sporting Goods Stores,True
+459110,Sporting Goods Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+459110,Sporting Goods Retailers,454390,Other Direct Selling Establishments,True
+459120,"Hobby, Toy, and Game Retailers",451120,"Hobby, Toy, and Game Stores",True
+459120,"Hobby, Toy, and Game Retailers",454110,Electronic Shopping and Mail-Order Houses,True
+459120,"Hobby, Toy, and Game Retailers",454390,Other Direct Selling Establishments,True
+459130,"Sewing, Needlework, and Piece Goods Retailers",451130,"Sewing, Needlework, and Piece Goods Stores",True
+459130,"Sewing, Needlework, and Piece Goods Retailers",454110,Electronic Shopping and Mail-Order Houses,True
+459130,"Sewing, Needlework, and Piece Goods Retailers",454390,Other Direct Selling Establishments,True
+459140,Musical Instrument and Supplies Retailers,451140,Musical Instrument and Supplies Stores,True
+459140,Musical Instrument and Supplies Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+459140,Musical Instrument and Supplies Retailers,454390,Other Direct Selling Establishments,True
+459210,Book Retailers and News Dealers,451211,Book Stores,True
+459210,Book Retailers and News Dealers,451212,News Dealers and Newsstands,True
+459210,Book Retailers and News Dealers,454110,Electronic Shopping and Mail-Order Houses,True
+459210,Book Retailers and News Dealers,454390,Other Direct Selling Establishments,True
+459310,Florists,453110,Florists,True
+459310,Florists,454110,Electronic Shopping and Mail-Order Houses,True
+459310,Florists,454390,Other Direct Selling Establishments,True
+459410,Office Supplies and Stationery Retailers,453210,Office Supplies and Stationery Stores,True
+459410,Office Supplies and Stationery Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+459410,Office Supplies and Stationery Retailers,454390,Other Direct Selling Establishments,True
+459420,"Gift, Novelty, and Souvenir Retailers",453220,"Gift, Novelty, and Souvenir Stores",True
+459420,"Gift, Novelty, and Souvenir Retailers",454110,Electronic Shopping and Mail-Order Houses,True
+459420,"Gift, Novelty, and Souvenir Retailers",454390,Other Direct Selling Establishments,True
+459510,Used Merchandise Retailers,453310,Used Merchandise Stores,True
+459510,Used Merchandise Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+459510,Used Merchandise Retailers,454390,Other Direct Selling Establishments,True
+459910,Pet and Pet Supplies Retailers,453910,Pet and Pet Supplies Stores,True
+459910,Pet and Pet Supplies Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+459910,Pet and Pet Supplies Retailers,454390,Other Direct Selling Establishments,True
+459920,Art Dealers,453920,Art Dealers,True
+459920,Art Dealers,454110,Electronic Shopping and Mail-Order Houses,True
+459920,Art Dealers,454390,Other Direct Selling Establishments,True
+459930,Manufactured (Mobile) Home Dealers,453930,Manufactured (Mobile) Home Dealers,False
+459991,"Tobacco, Electronic Cigarette, and Other Smoking Supplies Retailers",453991,Tobacco Stores,True
+459991,"Tobacco, Electronic Cigarette, and Other Smoking Supplies Retailers",453998,"All Other Miscellaneous Store Retailers (except Tobacco Stores) - electronic cigarette stores and marijuana stores, medical or recreational",True
+459991,"Tobacco, Electronic Cigarette, and Other Smoking Supplies Retailers",454110,Electronic Shopping and Mail-Order Houses,True
+459991,"Tobacco, Electronic Cigarette, and Other Smoking Supplies Retailers",454390,Other Direct Selling Establishments,True
+459999,All Other Miscellaneous Retailers,453998,"All Other Miscellaneous Store Retailers (except Tobacco Stores) - except general merchandise auction houses, electronic cigarette stores, and marijuana stores, medical or recreational",True
+459999,All Other Miscellaneous Retailers,454110,Electronic Shopping and Mail-Order Houses,True
+459999,All Other Miscellaneous Retailers,454390,Other Direct Selling Establishments,True
+481111,Scheduled Passenger Air Transportation,481111,Scheduled Passenger Air Transportation,False
+481112,Scheduled Freight Air Transportation,481112,Scheduled Freight Air Transportation,False
+481211,Nonscheduled Chartered Passenger Air Transportation,481211,Nonscheduled Chartered Passenger Air Transportation,False
+481212,Nonscheduled Chartered Freight Air Transportation,481212,Nonscheduled Chartered Freight Air Transportation,False
+481219,Other Nonscheduled Air Transportation,481219,Other Nonscheduled Air Transportation,False
+482111,Line-Haul Railroads,482111,Line-Haul Railroads,False
+482112,Short Line Railroads,482112,Short Line Railroads,False
+483111,Deep Sea Freight Transportation,483111,Deep Sea Freight Transportation,False
+483112,Deep Sea Passenger Transportation,483112,Deep Sea Passenger Transportation,False
+483113,Coastal and Great Lakes Freight Transportation,483113,Coastal and Great Lakes Freight Transportation,False
+483114,Coastal and Great Lakes Passenger Transportation,483114,Coastal and Great Lakes Passenger Transportation,False
+483211,Inland Water Freight Transportation,483211,Inland Water Freight Transportation,False
+483212,Inland Water Passenger Transportation,483212,Inland Water Passenger Transportation,False
+484110,"General Freight Trucking, Local",484110,"General Freight Trucking, Local",False
+484121,"General Freight Trucking, Long-Distance, Truckload",484121,"General Freight Trucking, Long-Distance, Truckload",False
+484122,"General Freight Trucking, Long-Distance, Less Than Truckload",484122,"General Freight Trucking, Long-Distance, Less Than Truckload",False
+484210,Used Household and Office Goods Moving,484210,Used Household and Office Goods Moving,False
+484220,"Specialized Freight (except Used Goods) Trucking, Local",484220,"Specialized Freight (except Used Goods) Trucking, Local",False
+484230,"Specialized Freight (except Used Goods) Trucking, Long-Distance",484230,"Specialized Freight (except Used Goods) Trucking, Long-Distance",False
+485111,Mixed Mode Transit Systems,485111,Mixed Mode Transit Systems,False
+485112,Commuter Rail Systems,485112,Commuter Rail Systems,False
+485113,Bus and Other Motor Vehicle Transit Systems,485113,Bus and Other Motor Vehicle Transit Systems,False
+485119,Other Urban Transit Systems,485119,Other Urban Transit Systems,False
+485210,Interurban and Rural Bus Transportation,485210,Interurban and Rural Bus Transportation,False
+485310,Taxi and Ridesharing Services,485310,Taxi Service,False
+485320,Limousine Service,485320,Limousine Service,False
+485410,School and Employee Bus Transportation,485410,School and Employee Bus Transportation,False
+485510,Charter Bus Industry,485510,Charter Bus Industry,False
+485991,Special Needs Transportation,485991,Special Needs Transportation,False
+485999,All Other Transit and Ground Passenger Transportation,485999,All Other Transit and Ground Passenger Transportation,False
+486110,Pipeline Transportation of Crude Oil,486110,Pipeline Transportation of Crude Oil,False
+486210,Pipeline Transportation of Natural Gas,486210,Pipeline Transportation of Natural Gas,False
+486910,Pipeline Transportation of Refined Petroleum Products,486910,Pipeline Transportation of Refined Petroleum Products,False
+486990,All Other Pipeline Transportation,486990,All Other Pipeline Transportation,False
+487110,"Scenic and Sightseeing Transportation, Land",487110,"Scenic and Sightseeing Transportation, Land",False
+487210,"Scenic and Sightseeing Transportation, Water",487210,"Scenic and Sightseeing Transportation, Water",False
+487990,"Scenic and Sightseeing Transportation, Other",487990,"Scenic and Sightseeing Transportation, Other",False
+488111,Air Traffic Control,488111,Air Traffic Control,False
+488119,Other Airport Operations,488119,Other Airport Operations,False
+488190,Other Support Activities for Air Transportation,488190,Other Support Activities for Air Transportation,False
+488210,Support Activities for Rail Transportation,488210,Support Activities for Rail Transportation,False
+488310,Port and Harbor Operations,488310,Port and Harbor Operations,False
+488320,Marine Cargo Handling,488320,Marine Cargo Handling,False
+488330,Navigational Services to Shipping,488330,Navigational Services to Shipping,False
+488390,Other Support Activities for Water Transportation,488390,Other Support Activities for Water Transportation,False
+488410,Motor Vehicle Towing,488410,Motor Vehicle Towing,False
+488490,Other Support Activities for Road Transportation,488490,Other Support Activities for Road Transportation,False
+488510,Freight Transportation Arrangement,488510,Freight Transportation Arrangement,False
+488991,Packing and Crating,488991,Packing and Crating,False
+488999,All Other Support Activities for Transportation,488999,All Other Support Activities for Transportation,False
+491110,Postal Service,491110,Postal Service,False
+492110,Couriers and Express Delivery Services,492110,Couriers and Express Delivery Services,False
+492210,Local Messengers and Local Delivery,492210,Local Messengers and Local Delivery,False
+493110,General Warehousing and Storage,493110,General Warehousing and Storage,False
+493120,Refrigerated Warehousing and Storage,493120,Refrigerated Warehousing and Storage,False
+493130,Farm Product Warehousing and Storage,493130,Farm Product Warehousing and Storage,False
+493190,Other Warehousing and Storage,493190,Other Warehousing and Storage,False
+512110,Motion Picture and Video Production,512110,Motion Picture and Video Production,False
+512120,Motion Picture and Video Distribution,512120,Motion Picture and Video Distribution,False
+512131,Motion Picture Theaters (except Drive-Ins),512131,Motion Picture Theaters (except Drive-Ins),False
+512132,Drive-In Motion Picture Theaters,512132,Drive-In Motion Picture Theaters,False
+512191,Teleproduction and Other Postproduction Services,512191,Teleproduction and Other Postproduction Services,False
+512199,Other Motion Picture and Video Industries,512199,Other Motion Picture and Video Industries,False
+512230,Music Publishers,512230,Music Publishers,False
+512240,Sound Recording Studios,512240,Sound Recording Studios,False
+512250,Record Production and Distribution,512250,Record Production and Distribution,False
+512290,Other Sound Recording Industries,512290,Other Sound Recording Industries,False
+513110,Newspaper Publishers,511110,Newspaper Publishers,True
+513110,Newspaper Publishers,519130,Internet Publishing and Broadcasting and Web Search Portals - Internet newspaper publishers,True
+513120,Periodical Publishers,511120,Periodical Publishers,True
+513120,Periodical Publishers,519130,Internet Publishing and Broadcasting and Web Search Portals - Internet periodical publishers,True
+513130,Book Publishers,511130,Book Publishers,True
+513130,Book Publishers,519130,Internet Publishing and Broadcasting and Web Search Portals - Internet book publishers,True
+513140,Directory and Mailing List Publishers,511140,Directory and Mailing List Publishers,True
+513140,Directory and Mailing List Publishers,519130,Internet Publishing and Broadcasting and Web Search Portals - Internet directory and mailing list publishers,True
+513191,Greeting Card Publishers,511191,Greeting Card Publishers,True
+513191,Greeting Card Publishers,519130,Internet Publishing and Broadcasting and Web Search Portals - Internet greeting card publishers,True
+513199,All Other Publishers,511199,All Other Publishers,True
+513199,All Other Publishers,519130,Internet Publishing and Broadcasting and Web Search Portals - all other Internet publishers,True
+513210,Software Publishers,511210,Software Publishers,False
+516110,Radio Broadcasting Stations,515112,Radio Stations,False
+516120,Television Broadcasting Stations,515120,Television Broadcasting - television broadcasting stations,False
+516210,"Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers",515111,Radio Networks,True
+516210,"Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers",515120,Television Broadcasting - television networks,True
+516210,"Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers",515210,Cable and Other Subscription Programming,True
+516210,"Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers",519110,News Syndicates,True
+516210,"Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers",519130,Internet Publishing and Broadcasting and Web Search Portals - Internet broadcasting,True
+517111,Wired Telecommunications Carriers,517311,Wired Telecommunications Carriers,False
+517112,Wireless Telecommunications Carriers (except Satellite),517312,Wireless Telecommunications Carriers (except Satellite) - except agents for wireless telecommunications carriers,False
+517121,Telecommunications Resellers,517911,Telecommunications Resellers - except agents for wireless telecommunications resellers,False
+517122,Agents for Wireless Telecommunications Services,517312,Wireless Telecommunications Carriers (except Satellite) - agents for wireless telecommunications carriers,True
+517122,Agents for Wireless Telecommunications Services,517911,Telecommunications Resellers - agents for wireless telecommunications resellers,True
+517410,Satellite Telecommunications,517410,Satellite Telecommunications,False
+517810,All Other Telecommunications,517919,All Other Telecommunications,False
+518210,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",518210,"Data Processing, Hosting, and Related Services",False
+519210,Libraries and Archives,519120,Libraries and Archives,False
+519290,Web Search Portals and All Other Information Services,519130,Internet Publishing and Broadcasting and Web Search Portals - web search portals,True
+519290,Web Search Portals and All Other Information Services,519190,All Other Information Services,True
+521110,Monetary Authorities-Central Bank,521110,Monetary Authorities-Central Bank,False
+522110,Commercial Banking,522110,Commercial Banking,False
+522130,Credit Unions,522130,Credit Unions,False
+522180,Savings Institutions and Other Depository Credit Intermediation,522120,Savings Institutions,True
+522180,Savings Institutions and Other Depository Credit Intermediation,522190,Other Depository Credit Intermediation,True
+522210,Credit Card Issuing,522210,Credit Card Issuing,False
+522220,Sales Financing,522220,Sales Financing,False
+522291,Consumer Lending,522291,Consumer Lending,False
+522292,Real Estate Credit,522292,Real Estate Credit,False
+522299,"International, Secondary Market, and All Other Nondepository Credit Intermediation",522293,International Trade Financing,True
+522299,"International, Secondary Market, and All Other Nondepository Credit Intermediation",522294,Secondary Market Financing,True
+522299,"International, Secondary Market, and All Other Nondepository Credit Intermediation",522298,All Other Nondepository Credit Intermediation,True
+522310,Mortgage and Nonmortgage Loan Brokers,522310,Mortgage and Nonmortgage Loan Brokers,False
+522320,"Financial Transactions Processing, Reserve, and Clearinghouse Activities",522320,"Financial Transactions Processing, Reserve, and Clearinghouse Activities",False
+522390,Other Activities Related to Credit Intermediation,522390,Other Activities Related to Credit Intermediation,False
+523150,Investment Banking and Securities Intermediation,523110,Investment Banking and Securities Dealing,True
+523150,Investment Banking and Securities Intermediation,523120,Securities Brokerage,True
+523160,Commodity Contracts Intermediation,523130,Commodity Contracts Dealing,True
+523160,Commodity Contracts Intermediation,523140,Commodity Contracts Brokerage,True
+523210,Securities and Commodity Exchanges,523210,Securities and Commodity Exchanges,False
+523910,Miscellaneous Intermediation,523910,Miscellaneous Intermediation,False
+523940,Portfolio Management and Investment Advice,523920,Portfolio Management,True
+523940,Portfolio Management and Investment Advice,523930,Investment Advice,True
+523991,"Trust, Fiduciary, and Custody Activities",523991,"Trust, Fiduciary, and Custody Activities",False
+523999,Miscellaneous Financial Investment Activities,523999,Miscellaneous Financial Investment Activities,False
+524113,Direct Life Insurance Carriers,524113,Direct Life Insurance Carriers,False
+524114,Direct Health and Medical Insurance Carriers,524114,Direct Health and Medical Insurance Carriers,False
+524126,Direct Property and Casualty Insurance Carriers,524126,Direct Property and Casualty Insurance Carriers,False
+524127,Direct Title Insurance Carriers,524127,Direct Title Insurance Carriers,False
+524128,"Other Direct Insurance (except Life, Health, and Medical) Carriers",524128,"Other Direct Insurance (except Life, Health, and Medical) Carriers",False
+524130,Reinsurance Carriers,524130,Reinsurance Carriers,False
+524210,Insurance Agencies and Brokerages,524210,Insurance Agencies and Brokerages,False
+524291,Claims Adjusting,524291,Claims Adjusting,False
+524292,Pharmacy Benefit Management and Other Third Party Administration of Insurance and Pension Funds,524292,Third Party Administration of Insurance and Pension Funds,False
+524298,All Other Insurance Related Activities,524298,All Other Insurance Related Activities,False
+525110,Pension Funds,525110,Pension Funds,False
+525120,Health and Welfare Funds,525120,Health and Welfare Funds,False
+525190,Other Insurance Funds,525190,Other Insurance Funds,False
+525910,Open-End Investment Funds,525910,Open-End Investment Funds,False
+525920,"Trusts, Estates, and Agency Accounts",525920,"Trusts, Estates, and Agency Accounts",False
+525990,Other Financial Vehicles,525990,Other Financial Vehicles,False
+531110,Lessors of Residential Buildings and Dwellings,531110,Lessors of Residential Buildings and Dwellings,False
+531120,Lessors of Nonresidential Buildings (except Miniwarehouses),531120,Lessors of Nonresidential Buildings (except Miniwarehouses),False
+531130,Lessors of Miniwarehouses and Self-Storage Units,531130,Lessors of Miniwarehouses and Self-Storage Units,False
+531190,Lessors of Other Real Estate Property,531190,Lessors of Other Real Estate Property,False
+531210,Offices of Real Estate Agents and Brokers,531210,Offices of Real Estate Agents and Brokers,False
+531311,Residential Property Managers,531311,Residential Property Managers,False
+531312,Nonresidential Property Managers,531312,Nonresidential Property Managers,False
+531320,Offices of Real Estate Appraisers,531320,Offices of Real Estate Appraisers,False
+531390,Other Activities Related to Real Estate,531390,Other Activities Related to Real Estate,False
+532111,Passenger Car Rental,532111,Passenger Car Rental,False
+532112,Passenger Car Leasing,532112,Passenger Car Leasing,False
+532120,"Truck, Utility Trailer, and RV (Recreational Vehicle) Rental and Leasing",532120,"Truck, Utility Trailer, and RV (Recreational Vehicle) Rental and Leasing",False
+532210,Consumer Electronics and Appliances Rental,532210,Consumer Electronics and Appliances Rental,False
+532281,Formal Wear and Costume Rental,532281,Formal Wear and Costume Rental,False
+532282,Video Tape and Disc Rental,532282,Video Tape and Disc Rental,False
+532283,Home Health Equipment Rental,532283,Home Health Equipment Rental,False
+532284,Recreational Goods Rental,532284,Recreational Goods Rental,False
+532289,All Other Consumer Goods Rental,532289,All Other Consumer Goods Rental,False
+532310,General Rental Centers,532310,General Rental Centers,False
+532411,"Commercial Air, Rail, and Water Transportation Equipment Rental and Leasing",532411,"Commercial Air, Rail, and Water Transportation Equipment Rental and Leasing",False
+532412,"Construction, Mining, and Forestry Machinery and Equipment Rental and Leasing",532412,"Construction, Mining, and Forestry Machinery and Equipment Rental and Leasing",False
+532420,Office Machinery and Equipment Rental and Leasing,532420,Office Machinery and Equipment Rental and Leasing,False
+532490,Other Commercial and Industrial Machinery and Equipment Rental and Leasing,532490,Other Commercial and Industrial Machinery and Equipment Rental and Leasing,False
+533110,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),533110,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),False
+541110,Offices of Lawyers,541110,Offices of Lawyers,False
+541120,Offices of Notaries,541120,Offices of Notaries,False
+541191,Title Abstract and Settlement Offices,541191,Title Abstract and Settlement Offices,False
+541199,All Other Legal Services,541199,All Other Legal Services,False
+541211,Offices of Certified Public Accountants,541211,Offices of Certified Public Accountants,False
+541213,Tax Preparation Services,541213,Tax Preparation Services,False
+541214,Payroll Services,541214,Payroll Services,False
+541219,Other Accounting Services,541219,Other Accounting Services,False
+541310,Architectural Services,541310,Architectural Services,False
+541320,Landscape Architectural Services,541320,Landscape Architectural Services,False
+541330,Engineering Services,541330,Engineering Services,False
+541340,Drafting Services,541340,Drafting Services,False
+541350,Building Inspection Services,541350,Building Inspection Services,False
+541360,Geophysical Surveying and Mapping Services,541360,Geophysical Surveying and Mapping Services,False
+541370,Surveying and Mapping (except Geophysical) Services,541370,Surveying and Mapping (except Geophysical) Services,False
+541380,Testing Laboratories and Services,541380,Testing Laboratories,False
+541410,Interior Design Services,541410,Interior Design Services,False
+541420,Industrial Design Services,541420,Industrial Design Services,False
+541430,Graphic Design Services,541430,Graphic Design Services,False
+541490,Other Specialized Design Services,541490,Other Specialized Design Services,False
+541511,Custom Computer Programming Services,541511,Custom Computer Programming Services,False
+541512,Computer Systems Design Services,541512,Computer Systems Design Services,False
+541513,Computer Facilities Management Services,541513,Computer Facilities Management Services,False
+541519,Other Computer Related Services,541519,Other Computer Related Services,False
+541611,Administrative Management and General Management Consulting Services,541611,Administrative Management and General Management Consulting Services,False
+541612,Human Resources Consulting Services,541612,Human Resources Consulting Services,False
+541613,Marketing Consulting Services,541613,Marketing Consulting Services,False
+541614,"Process, Physical Distribution, and Logistics Consulting Services",541614,"Process, Physical Distribution, and Logistics Consulting Services",False
+541618,Other Management Consulting Services,541618,Other Management Consulting Services,False
+541620,Environmental Consulting Services,541620,Environmental Consulting Services,False
+541690,Other Scientific and Technical Consulting Services,541690,Other Scientific and Technical Consulting Services,False
+541713,Research and Development in Nanotechnology,541713,Research and Development in Nanotechnology,False
+541714,Research and Development in Biotechnology (except Nanobiotechnology),541714,Research and Development in Biotechnology (except Nanobiotechnology),False
+541715,"Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)",541715,"Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)",False
+541720,Research and Development in the Social Sciences and Humanities,541720,Research and Development in the Social Sciences and Humanities,False
+541810,Advertising Agencies,541810,Advertising Agencies,False
+541820,Public Relations Agencies,541820,Public Relations Agencies,False
+541830,Media Buying Agencies,541830,Media Buying Agencies,False
+541840,Media Representatives,541840,Media Representatives,False
+541850,Indoor and Outdoor Display Advertising,541850,Outdoor Advertising,False
+541860,Direct Mail Advertising,541860,Direct Mail Advertising,False
+541870,Advertising Material Distribution Services,541870,Advertising Material Distribution Services,False
+541890,Other Services Related to Advertising,541890,Other Services Related to Advertising,False
+541910,Marketing Research and Public Opinion Polling,541910,Marketing Research and Public Opinion Polling,False
+541921,"Photography Studios, Portrait",541921,"Photography Studios, Portrait",False
+541922,Commercial Photography,541922,Commercial Photography,False
+541930,Translation and Interpretation Services,541930,Translation and Interpretation Services,False
+541940,Veterinary Services,541940,Veterinary Services,False
+541990,"All Other Professional, Scientific, and Technical Services",541990,"All Other Professional, Scientific, and Technical Services",False
+551111,Offices of Bank Holding Companies,551111,Offices of Bank Holding Companies,False
+551112,Offices of Other Holding Companies,551112,Offices of Other Holding Companies,False
+551114,"Corporate, Subsidiary, and Regional Managing Offices",551114,"Corporate, Subsidiary, and Regional Managing Offices",False
+561110,Office Administrative Services,561110,Office Administrative Services,False
+561210,Facilities Support Services,561210,Facilities Support Services,False
+561311,Employment Placement Agencies,561311,Employment Placement Agencies,False
+561312,Executive Search Services,561312,Executive Search Services,False
+561320,Temporary Help Services,561320,Temporary Help Services,False
+561330,Professional Employer Organizations,561330,Professional Employer Organizations,False
+561410,Document Preparation Services,561410,Document Preparation Services,False
+561421,Telephone Answering Services,561421,Telephone Answering Services,False
+561422,Telemarketing Bureaus and Other Contact Centers,561422,Telemarketing Bureaus and Other Contact Centers,False
+561431,Private Mail Centers,561431,Private Mail Centers,False
+561439,Other Business Service Centers (including Copy Shops),561439,Other Business Service Centers (including Copy Shops),False
+561440,Collection Agencies,561440,Collection Agencies,False
+561450,Credit Bureaus,561450,Credit Bureaus,False
+561491,Repossession Services,561491,Repossession Services,False
+561492,Court Reporting and Stenotype Services,561492,Court Reporting and Stenotype Services,False
+561499,All Other Business Support Services,561499,All Other Business Support Services,False
+561510,Travel Agencies,561510,Travel Agencies,False
+561520,Tour Operators,561520,Tour Operators,False
+561591,Convention and Visitors Bureaus,561591,Convention and Visitors Bureaus,False
+561599,All Other Travel Arrangement and Reservation Services,561599,All Other Travel Arrangement and Reservation Services,False
+561611,Investigation and Personal Background Check Services,561611,Investigation Services,False
+561612,Security Guards and Patrol Services,561612,Security Guards and Patrol Services,False
+561613,Armored Car Services,561613,Armored Car Services,False
+561621,Security Systems Services (except Locksmiths),561621,Security Systems Services (except Locksmiths),False
+561622,Locksmiths,561622,Locksmiths,False
+561710,Exterminating and Pest Control Services,561710,Exterminating and Pest Control Services,False
+561720,Janitorial Services,561720,Janitorial Services,False
+561730,Landscaping Services,561730,Landscaping Services,False
+561740,Carpet and Upholstery Cleaning Services,561740,Carpet and Upholstery Cleaning Services,False
+561790,Other Services to Buildings and Dwellings,561790,Other Services to Buildings and Dwellings,False
+561910,Packaging and Labeling Services,561910,Packaging and Labeling Services,False
+561920,Convention and Trade Show Organizers,561920,Convention and Trade Show Organizers,False
+561990,All Other Support Services,561990,All Other Support Services,False
+562111,Solid Waste Collection,562111,Solid Waste Collection,False
+562112,Hazardous Waste Collection,562112,Hazardous Waste Collection,False
+562119,Other Waste Collection,562119,Other Waste Collection,False
+562211,Hazardous Waste Treatment and Disposal,562211,Hazardous Waste Treatment and Disposal,False
+562212,Solid Waste Landfill,562212,Solid Waste Landfill,False
+562213,Solid Waste Combustors and Incinerators,562213,Solid Waste Combustors and Incinerators,False
+562219,Other Nonhazardous Waste Treatment and Disposal,562219,Other Nonhazardous Waste Treatment and Disposal,False
+562910,Remediation Services,562910,Remediation Services,False
+562920,Materials Recovery Facilities,562920,Materials Recovery Facilities,False
+562991,Septic Tank and Related Services,562991,Septic Tank and Related Services,False
+562998,All Other Miscellaneous Waste Management Services,562998,All Other Miscellaneous Waste Management Services,False
+611110,Elementary and Secondary Schools,611110,Elementary and Secondary Schools,False
+611210,Junior Colleges,611210,Junior Colleges,False
+611310,"Colleges, Universities, and Professional Schools",611310,"Colleges, Universities, and Professional Schools",False
+611410,Business and Secretarial Schools,611410,Business and Secretarial Schools,False
+611420,Computer Training,611420,Computer Training,False
+611430,Professional and Management Development Training,611430,Professional and Management Development Training,False
+611511,Cosmetology and Barber Schools,611511,Cosmetology and Barber Schools,False
+611512,Flight Training,611512,Flight Training,False
+611513,Apprenticeship Training,611513,Apprenticeship Training,False
+611519,Other Technical and Trade Schools,611519,Other Technical and Trade Schools,False
+611610,Fine Arts Schools,611610,Fine Arts Schools,False
+611620,Sports and Recreation Instruction,611620,Sports and Recreation Instruction,False
+611630,Language Schools,611630,Language Schools,False
+611691,Exam Preparation and Tutoring,611691,Exam Preparation and Tutoring,False
+611692,Automobile Driving Schools,611692,Automobile Driving Schools,False
+611699,All Other Miscellaneous Schools and Instruction,611699,All Other Miscellaneous Schools and Instruction,False
+611710,Educational Support Services,611710,Educational Support Services,False
+621111,Offices of Physicians (except Mental Health Specialists),621111,Offices of Physicians (except Mental Health Specialists),False
+621112,"Offices of Physicians, Mental Health Specialists",621112,"Offices of Physicians, Mental Health Specialists",False
+621210,Offices of Dentists,621210,Offices of Dentists,False
+621310,Offices of Chiropractors,621310,Offices of Chiropractors,False
+621320,Offices of Optometrists,621320,Offices of Optometrists,False
+621330,Offices of Mental Health Practitioners (except Physicians),621330,Offices of Mental Health Practitioners (except Physicians),False
+621340,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",621340,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",False
+621391,Offices of Podiatrists,621391,Offices of Podiatrists,False
+621399,Offices of All Other Miscellaneous Health Practitioners,621399,Offices of All Other Miscellaneous Health Practitioners,False
+621410,Family Planning Centers,621410,Family Planning Centers,False
+621420,Outpatient Mental Health and Substance Abuse Centers,621420,Outpatient Mental Health and Substance Abuse Centers,False
+621491,HMO Medical Centers,621491,HMO Medical Centers,False
+621492,Kidney Dialysis Centers,621492,Kidney Dialysis Centers,False
+621493,Freestanding Ambulatory Surgical and Emergency Centers,621493,Freestanding Ambulatory Surgical and Emergency Centers,False
+621498,All Other Outpatient Care Centers,621498,All Other Outpatient Care Centers,False
+621511,Medical Laboratories,621511,Medical Laboratories,False
+621512,Diagnostic Imaging Centers,621512,Diagnostic Imaging Centers,False
+621610,Home Health Care Services,621610,Home Health Care Services,False
+621910,Ambulance Services,621910,Ambulance Services,False
+621991,Blood and Organ Banks,621991,Blood and Organ Banks,False
+621999,All Other Miscellaneous Ambulatory Health Care Services,621999,All Other Miscellaneous Ambulatory Health Care Services,False
+622110,General Medical and Surgical Hospitals,622110,General Medical and Surgical Hospitals,False
+622210,Psychiatric and Substance Abuse Hospitals,622210,Psychiatric and Substance Abuse Hospitals,False
+622310,Specialty (except Psychiatric and Substance Abuse) Hospitals,622310,Specialty (except Psychiatric and Substance Abuse) Hospitals,False
+623110,Nursing Care Facilities (Skilled Nursing Facilities),623110,Nursing Care Facilities (Skilled Nursing Facilities),False
+623210,Residential Intellectual and Developmental Disability Facilities,623210,Residential Intellectual and Developmental Disability Facilities,False
+623220,Residential Mental Health and Substance Abuse Facilities,623220,Residential Mental Health and Substance Abuse Facilities,False
+623311,Continuing Care Retirement Communities,623311,Continuing Care Retirement Communities,False
+623312,Assisted Living Facilities for the Elderly,623312,Assisted Living Facilities for the Elderly,False
+623990,Other Residential Care Facilities,623990,Other Residential Care Facilities,False
+624110,Child and Youth Services,624110,Child and Youth Services,False
+624120,Services for the Elderly and Persons with Disabilities,624120,Services for the Elderly and Persons with Disabilities,False
+624190,Other Individual and Family Services,624190,Other Individual and Family Services,False
+624210,Community Food Services,624210,Community Food Services,False
+624221,Temporary Shelters,624221,Temporary Shelters,False
+624229,Other Community Housing Services,624229,Other Community Housing Services,False
+624230,Emergency and Other Relief Services,624230,Emergency and Other Relief Services,False
+624310,Vocational Rehabilitation Services,624310,Vocational Rehabilitation Services,False
+624410,Child Care Services,624410,Child Day Care Services,False
+711110,Theater Companies and Dinner Theaters,711110,Theater Companies and Dinner Theaters,False
+711120,Dance Companies,711120,Dance Companies,False
+711130,Musical Groups and Artists,711130,Musical Groups and Artists,False
+711190,Other Performing Arts Companies,711190,Other Performing Arts Companies,False
+711211,Sports Teams and Clubs,711211,Sports Teams and Clubs,False
+711212,Racetracks,711212,Racetracks,False
+711219,Other Spectator Sports,711219,Other Spectator Sports,False
+711310,"Promoters of Performing Arts, Sports, and Similar Events with Facilities",711310,"Promoters of Performing Arts, Sports, and Similar Events with Facilities",False
+711320,"Promoters of Performing Arts, Sports, and Similar Events without Facilities",711320,"Promoters of Performing Arts, Sports, and Similar Events without Facilities",False
+711410,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures",711410,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures",False
+711510,"Independent Artists, Writers, and Performers",711510,"Independent Artists, Writers, and Performers",False
+712110,Museums,712110,Museums,False
+712120,Historical Sites,712120,Historical Sites,False
+712130,Zoos and Botanical Gardens,712130,Zoos and Botanical Gardens,False
+712190,Nature Parks and Other Similar Institutions,712190,Nature Parks and Other Similar Institutions,False
+713110,Amusement and Theme Parks,713110,Amusement and Theme Parks,False
+713120,Amusement Arcades,713120,Amusement Arcades,False
+713210,Casinos (except Casino Hotels),713210,Casinos (except Casino Hotels),False
+713290,Other Gambling Industries,713290,Other Gambling Industries,False
+713910,Golf Courses and Country Clubs,713910,Golf Courses and Country Clubs,False
+713920,Skiing Facilities,713920,Skiing Facilities,False
+713930,Marinas,713930,Marinas,False
+713940,Fitness and Recreational Sports Centers,713940,Fitness and Recreational Sports Centers,False
+713950,Bowling Centers,713950,Bowling Centers,False
+713990,All Other Amusement and Recreation Industries,713990,All Other Amusement and Recreation Industries,False
+721110,Hotels (except Casino Hotels) and Motels,721110,Hotels (except Casino Hotels) and Motels,False
+721120,Casino Hotels,721120,Casino Hotels,False
+721191,Bed-and-Breakfast Inns,721191,Bed-and-Breakfast Inns,False
+721199,All Other Traveler Accommodation,721199,All Other Traveler Accommodation,False
+721211,RV (Recreational Vehicle) Parks and Campgrounds,721211,RV (Recreational Vehicle) Parks and Campgrounds,False
+721214,Recreational and Vacation Camps (except Campgrounds),721214,Recreational and Vacation Camps (except Campgrounds),False
+721310,"Rooming and Boarding Houses, Dormitories, and Workers' Camps",721310,"Rooming and Boarding Houses, Dormitories, and Workers' Camps",False
+722310,Food Service Contractors,722310,Food Service Contractors,False
+722320,Caterers,722320,Caterers,False
+722330,Mobile Food Services,722330,Mobile Food Services,False
+722410,Drinking Places (Alcoholic Beverages),722410,Drinking Places (Alcoholic Beverages),False
+722511,Full-Service Restaurants,722511,Full-Service Restaurants,False
+722513,Limited-Service Restaurants,722513,Limited-Service Restaurants,False
+722514,"Cafeterias, Grill Buffets, and Buffets",722514,"Cafeterias, Grill Buffets, and Buffets",False
+722515,Snack and Nonalcoholic Beverage Bars,722515,Snack and Nonalcoholic Beverage Bars,False
+811111,General Automotive Repair,811111,General Automotive Repair,False
+811114,Specialized Automotive Repair,811112,Automotive Exhaust System Repair,True
+811114,Specialized Automotive Repair,811113,Automotive Transmission Repair,True
+811114,Specialized Automotive Repair,811118,Other Automotive Mechanical and Electrical Repair and Maintenance,True
+811121,"Automotive Body, Paint, and Interior Repair and Maintenance",811121,"Automotive Body, Paint, and Interior Repair and Maintenance",False
+811122,Automotive Glass Replacement Shops,811122,Automotive Glass Replacement Shops,False
+811191,Automotive Oil Change and Lubrication Shops,811191,Automotive Oil Change and Lubrication Shops,False
+811192,Car Washes,811192,Car Washes,False
+811198,All Other Automotive Repair and Maintenance,811198,All Other Automotive Repair and Maintenance,False
+811210,Electronic and Precision Equipment Repair and Maintenance,811211,Consumer Electronics Repair and Maintenance,True
+811210,Electronic and Precision Equipment Repair and Maintenance,811212,Computer and Office Machine Repair and Maintenance,True
+811210,Electronic and Precision Equipment Repair and Maintenance,811213,Communication Equipment Repair and Maintenance,True
+811210,Electronic and Precision Equipment Repair and Maintenance,811219,Other Electronic and Precision Equipment Repair and Maintenance,True
+811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,False
+811411,Home and Garden Equipment Repair and Maintenance,811411,Home and Garden Equipment Repair and Maintenance,False
+811412,Appliance Repair and Maintenance,811412,Appliance Repair and Maintenance,False
+811420,Reupholstery and Furniture Repair,811420,Reupholstery and Furniture Repair,False
+811430,Footwear and Leather Goods Repair,811430,Footwear and Leather Goods Repair,False
+811490,Other Personal and Household Goods Repair and Maintenance,811490,Other Personal and Household Goods Repair and Maintenance,False
+812111,Barber Shops,812111,Barber Shops,False
+812112,Beauty Salons,812112,Beauty Salons,False
+812113,Nail Salons,812113,Nail Salons,False
+812191,Diet and Weight Reducing Centers,812191,Diet and Weight Reducing Centers,False
+812199,Other Personal Care Services,812199,Other Personal Care Services,False
+812210,Funeral Homes and Funeral Services,812210,Funeral Homes and Funeral Services,False
+812220,Cemeteries and Crematories,812220,Cemeteries and Crematories,False
+812310,Coin-Operated Laundries and Drycleaners,812310,Coin-Operated Laundries and Drycleaners,False
+812320,Drycleaning and Laundry Services (except Coin-Operated),812320,Drycleaning and Laundry Services (except Coin-Operated),False
+812331,Linen Supply,812331,Linen Supply,False
+812332,Industrial Launderers,812332,Industrial Launderers,False
+812910,Pet Care (except Veterinary) Services,812910,Pet Care (except Veterinary) Services,False
+812921,Photofinishing Laboratories (except One-Hour),812921,Photofinishing Laboratories (except One-Hour),False
+812922,One-Hour Photofinishing,812922,One-Hour Photofinishing,False
+812930,Parking Lots and Garages,812930,Parking Lots and Garages,False
+812990,All Other Personal Services,812990,All Other Personal Services,False
+813110,Religious Organizations,813110,Religious Organizations,False
+813211,Grantmaking Foundations,813211,Grantmaking Foundations,False
+813212,Voluntary Health Organizations,813212,Voluntary Health Organizations,False
+813219,Other Grantmaking and Giving Services,813219,Other Grantmaking and Giving Services,False
+813311,Human Rights Organizations,813311,Human Rights Organizations,False
+813312,"Environment, Conservation and Wildlife Organizations",813312,"Environment, Conservation and Wildlife Organizations",False
+813319,Other Social Advocacy Organizations,813319,Other Social Advocacy Organizations,False
+813410,Civic and Social Organizations,813410,Civic and Social Organizations,False
+813910,Business Associations,813910,Business Associations,False
+813920,Professional Organizations,813920,Professional Organizations,False
+813930,Labor Unions and Similar Labor Organizations,813930,Labor Unions and Similar Labor Organizations,False
+813940,Political Organizations,813940,Political Organizations,False
+813990,"Other Similar Organizations (except Business, Professional, Labor, and Political Organizations)",813990,"Other Similar Organizations (except Business, Professional, Labor, and Political Organizations)",False
+814110,Private Households,814110,Private Households,False
+921110,Executive Offices,921110,Executive Offices,False
+921120,Legislative Bodies,921120,Legislative Bodies,False
+921130,Public Finance Activities,921130,Public Finance Activities,False
+921140,"Executive and Legislative Offices, Combined",921140,"Executive and Legislative Offices, Combined",False
+921150,American Indian and Alaska Native Tribal Governments,921150,American Indian and Alaska Native Tribal Governments,False
+921190,Other General Government Support,921190,Other General Government Support,False
+922110,Courts,922110,Courts,False
+922120,Police Protection,922120,Police Protection,False
+922130,Legal Counsel and Prosecution,922130,Legal Counsel and Prosecution,False
+922140,Correctional Institutions,922140,Correctional Institutions,False
+922150,Parole Offices and Probation Offices,922150,Parole Offices and Probation Offices,False
+922160,Fire Protection,922160,Fire Protection,False
+922190,"Other Justice, Public Order, and Safety Activities",922190,"Other Justice, Public Order, and Safety Activities",False
+923110,Administration of Education Programs,923110,Administration of Education Programs,False
+923120,Administration of Public Health Programs,923120,Administration of Public Health Programs,False
+923130,"Administration of Human Resource Programs (except Education, Public Health, and Veterans' Affairs Programs)",923130,"Administration of Human Resource Programs (except Education, Public Health, and Veterans' Affairs Programs)",False
+923140,Administration of Veterans' Affairs,923140,Administration of Veterans' Affairs,False
+924110,Administration of Air and Water Resource and Solid Waste Management Programs,924110,Administration of Air and Water Resource and Solid Waste Management Programs,False
+924120,Administration of Conservation Programs,924120,Administration of Conservation Programs,False
+925110,Administration of Housing Programs,925110,Administration of Housing Programs,False
+925120,Administration of Urban Planning and Community and Rural Development,925120,Administration of Urban Planning and Community and Rural Development,False
+926110,Administration of General Economic Programs,926110,Administration of General Economic Programs,False
+926120,Regulation and Administration of Transportation Programs,926120,Regulation and Administration of Transportation Programs,False
+926130,"Regulation and Administration of Communications, Electric, Gas, and Other Utilities",926130,"Regulation and Administration of Communications, Electric, Gas, and Other Utilities",False
+926140,Regulation of Agricultural Marketing and Commodities,926140,Regulation of Agricultural Marketing and Commodities,False
+926150,"Regulation, Licensing, and Inspection of Miscellaneous Commercial Sectors",926150,"Regulation, Licensing, and Inspection of Miscellaneous Commercial Sectors",False
+927110,Space Research and Technology,927110,Space Research and Technology,False
+928110,National Security,928110,National Security,False
+928120,International Affairs,928120,International Affairs,False

@@ -5,12 +5,12 @@
     <div>
       <p class="eyebrow">Step 2</p>
       <h1>Review extracted invoice data</h1>
-      <p class="hero-copy">Confirm that the invoice fields and line items look correct before running classification.</p>
+      <p class="hero-copy">Confirm that the invoice fields and line items look correct before the local NAICS classifier runs.</p>
     </div>
     <div class="page-actions">
       <a href="{{ url_for('upload_page') }}" class="ghost-link">Upload a different file</a>
       <form action="{{ url_for('classify_submit') }}" method="post" class="js-loading-form">
-        <button type="submit" data-loading-text="Classifying line items...">Run classification</button>
+        <button type="submit" data-loading-text="Classifying line items...">Run local classifier</button>
       </form>
     </div>
   </section>
